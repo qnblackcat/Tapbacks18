@@ -1,0 +1,2218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Languages</key>
+	<dict>
+		<key>ar</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>تفاعل(ت) بـ "%@" على مرفق</string>
+				<key>audio</key>
+				<string>تفاعل(ت) بـ "%@" على رسالة صوتية</string>
+				<key>contact</key>
+				<string>تفاعل(ت) بـ "%@" على جهة اتصال</string>
+				<key>event</key>
+				<string>تفاعل(ت) بـ "%@" على حدث</string>
+				<key>image</key>
+				<string>تفاعل(ت) بـ "%@" على صورة</string>
+				<key>location</key>
+				<string>تفاعل(ت) بـ "%@" على موقع</string>
+				<key>movie</key>
+				<string>تفاعل(ت) بـ "%@" على فيلم</string>
+				<key>text</key>
+				<string>تفاعل(ت) بـ "%@" على "%@"</string>
+				<key>walletOrder</key>
+				<string>تفاعل(ت) بـ "%@" على طلب في المحفظة</string>
+				<key>walletPass</key>
+				<string>تفاعل(ت) بـ "%@" على بطاقة في المحفظة</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>أزال(ت) تفاعل %@ عن مرفق</string>
+				<key>audio</key>
+				<string>أزال(ت) تفاعل %@ عن رسالة صوتية</string>
+				<key>contact</key>
+				<string>أزال(ت) تفاعل %@ عن جهة اتصال</string>
+				<key>event</key>
+				<string>أزال(ت) تفاعل %@ عن حدث</string>
+				<key>image</key>
+				<string>أزال(ت) تفاعل %@ عن صورة</string>
+				<key>location</key>
+				<string>أزال(ت) تفاعل %@ عن موقع</string>
+				<key>movie</key>
+				<string>أزال(ت) تفاعل %@ عن فيلم</string>
+				<key>text</key>
+				<string>أزال(ت) ‌%@‌ من " %@"</string>
+				<key>walletOrder</key>
+				<string>أزال(ت) تفاعل %@ عن طلب في المحفظة</string>
+				<key>walletPass</key>
+				<string>أزال(ت) تفاعل %@ عن بطاقة في المحفظة</string>
+			</dict>
+		</dict>
+		<key>bg</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Реагира с(ъс) %@ на прикачен файл</string>
+				<key>audio</key>
+				<string>Реагира с(ъс) %@ на аудио съобщение</string>
+				<key>contact</key>
+				<string>Реагира с(ъс) %@ на контакт</string>
+				<key>event</key>
+				<string>Реагира с(ъс) %@ на събитие</string>
+				<key>image</key>
+				<string>Реагира с(ъс) %@ на изображение</string>
+				<key>location</key>
+				<string>Реагира с(ъс) %@ на местоположение</string>
+				<key>movie</key>
+				<string>Реагира с(ъс) %@ на филм</string>
+				<key>text</key>
+				<string>Реакция: %@ на „%@“</string>
+				<key>walletOrder</key>
+				<string>Реагира с(ъс) %@ на поръчка в Портфейл</string>
+				<key>walletPass</key>
+				<string>Реагира с(ъс) %@ на пропуск в Портфейл</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Премахна %@ от прикачен файл</string>
+				<key>audio</key>
+				<string>Премахна %@ от аудио съобщение</string>
+				<key>contact</key>
+				<string>Премахна %@ от контакт</string>
+				<key>event</key>
+				<string>Премахна %@ от събитие</string>
+				<key>image</key>
+				<string>Премахна %@ от изображение</string>
+				<key>location</key>
+				<string>Премахна %@ от местоположение</string>
+				<key>movie</key>
+				<string>Премахна %@ от филм</string>
+				<key>text</key>
+				<string>Премахна %@ от „%@“</string>
+				<key>walletOrder</key>
+				<string>Премахна %@ от поръчка в Портфейл</string>
+				<key>walletPass</key>
+				<string>Премахна %@ от пропуск в Портфейл</string>
+			</dict>
+		</dict>
+		<key>ca</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>S’ha afegit %@ a un adjunt.</string>
+				<key>audio</key>
+				<string>S’ha afegit %@ a un missatge d’àudio.</string>
+				<key>contact</key>
+				<string>S’ha afegit %@ a un contacte.</string>
+				<key>event</key>
+				<string>S’ha afegit %@ a un esdeveniment.</string>
+				<key>image</key>
+				<string>S’ha afegit %@ a una imatge.</string>
+				<key>location</key>
+				<string>S’ha afegit %@ a una ubicació.</string>
+				<key>movie</key>
+				<string>S’ha afegit %@ a una pel·lícula.</string>
+				<key>text</key>
+				<string>%@ afegit a: “%@”</string>
+				<key>walletOrder</key>
+				<string>S’ha afegit %@ a una comanda de l’app Cartera.</string>
+				<key>walletPass</key>
+				<string>S’ha afegit %@ a un passi de l’app Cartera.</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>S’ha eliminat %@ d’un adjunt.</string>
+				<key>audio</key>
+				<string>S’ha eliminat %@ d’un missatge d’àudio.</string>
+				<key>contact</key>
+				<string>S’ha eliminat %@ d’un contacte.</string>
+				<key>event</key>
+				<string>S’ha eliminat %@ d’un esdeveniment.</string>
+				<key>image</key>
+				<string>S’ha eliminat %@ d’una imatge.</string>
+				<key>location</key>
+				<string>S’ha eliminat %@ d’una ubicació.</string>
+				<key>movie</key>
+				<string>S’ha eliminat %@ d’una pel·lícula.</string>
+				<key>text</key>
+				<string>%@ eliminat de: “%@”</string>
+				<key>walletOrder</key>
+				<string>S’ha eliminat %@ d’una comanda de l’app Cartera.</string>
+				<key>walletPass</key>
+				<string>S’ha eliminat %@ d’un passi de l’app Cartera.</string>
+			</dict>
+		</dict>
+		<key>cs</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Byla přidána reakce „%@“ k příloze</string>
+				<key>audio</key>
+				<string>Byla přidána reakce „%@“ ke zvukové zprávě</string>
+				<key>contact</key>
+				<string>Byla přidána reakce „%@“ ke kontaktu</string>
+				<key>event</key>
+				<string>Byla přidána reakce „%@“ k události</string>
+				<key>image</key>
+				<string>Byla přidána reakce „%@“ k obrázku</string>
+				<key>location</key>
+				<string>Byla přidána reakce „%@“ k místu</string>
+				<key>movie</key>
+				<string>Byla přidána reakce „%@“ k filmu</string>
+				<key>text</key>
+				<string>Přidána reakce %@ ke zprávě „%@“</string>
+				<key>walletOrder</key>
+				<string>Byla přidána reakce „%@“ k objednávce v Peněžence</string>
+				<key>walletPass</key>
+				<string>Byla přidána reakce „%@“ k lístku pro Peněženku</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Byla odstraněna reakce „%@“ na přílohu</string>
+				<key>audio</key>
+				<string>Byla odstraněna reakce „%@“ na zvukovou zprávu</string>
+				<key>contact</key>
+				<string>Byla odstraněna reakce „%@“ na kontakt</string>
+				<key>event</key>
+				<string>Byla odstraněna reakce „%@“ na událost</string>
+				<key>image</key>
+				<string>Byla odstraněna reakce „%@“ na obrázek</string>
+				<key>location</key>
+				<string>Byla odstraněna reakce „%@“ na místo</string>
+				<key>movie</key>
+				<string>Byla odstraněna reakce „%@“ na film</string>
+				<key>text</key>
+				<string>Odstraněna reakce %@ z „%@“</string>
+				<key>walletOrder</key>
+				<string>Byla odstraněna reakce „%@“ na objednávku v Peněžence</string>
+				<key>walletPass</key>
+				<string>Byla odstraněna reakce „%@“ na lístek pro Peněženku</string>
+			</dict>
+		</dict>
+		<key>da</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reagerede med %@ på et bilag</string>
+				<key>audio</key>
+				<string>Reagerede med %@ på en lydbesked</string>
+				<key>contact</key>
+				<string>Reagerede med %@ på en kontakt</string>
+				<key>event</key>
+				<string>Reagerede med %@ på en begivenhed</string>
+				<key>image</key>
+				<string>Reagerede med %@ på et billede</string>
+				<key>location</key>
+				<string>Reagerede med %@ på en lokalitet</string>
+				<key>movie</key>
+				<string>Reagerede med %@ på en film</string>
+				<key>text</key>
+				<string>Reagerede med %@ på “%@”</string>
+				<key>walletOrder</key>
+				<string>Reagerede med %@ på en Wallet-bestilling</string>
+				<key>walletPass</key>
+				<string>Reagerede med %@ på et Wallet-kort</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Fjernede %@ fra et bilag</string>
+				<key>audio</key>
+				<string>Fjernede %@ fra en lydbesked</string>
+				<key>contact</key>
+				<string>Fjernede %@ fra en kontakt</string>
+				<key>event</key>
+				<string>Fjernede %@ fra en begivenhed</string>
+				<key>image</key>
+				<string>Fjernede %@ fra et billede</string>
+				<key>location</key>
+				<string>Fjernede %@ fra en lokalitet</string>
+				<key>movie</key>
+				<string>Fjernede %@ fra en film</string>
+				<key>text</key>
+				<string>Fjernede %@ fra “%@”</string>
+				<key>walletOrder</key>
+				<string>Fjernede %@ fra en Wallet-bestilling</string>
+				<key>walletPass</key>
+				<string>Fjernede %@ fra et Wallet-kort</string>
+			</dict>
+		</dict>
+		<key>de</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Hat mit %@ auf einen Anhang reagiert.</string>
+				<key>audio</key>
+				<string>Hat mit %@ auf eine Audionachricht reagiert.</string>
+				<key>contact</key>
+				<string>Hat mit %@ auf einen Kontakt reagiert.</string>
+				<key>event</key>
+				<string>Hat mit %@ auf ein Ereignis reagiert.</string>
+				<key>image</key>
+				<string>Hat mit %@ auf ein Bild reagiert.</string>
+				<key>location</key>
+				<string>Hat mit %@ auf einen Ort reagiert.</string>
+				<key>movie</key>
+				<string>Hat mit %@ auf einen Film reagiert.</string>
+				<key>text</key>
+				<string>hat mit %@ auf „%@“ reagiert</string>
+				<key>walletOrder</key>
+				<string>Hat mit %@ auf eine Wallet-Bestellung reagiert.</string>
+				<key>walletPass</key>
+				<string>Hat mit %@ auf eine Wallet-Karte reagiert.</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Hat %@ von einem Anhang entfernt.</string>
+				<key>audio</key>
+				<string>Hat %@ von einer Audionachricht entfernt.</string>
+				<key>contact</key>
+				<string>Hat %@ von einem Kontakt entfernt.</string>
+				<key>event</key>
+				<string>Hat %@ von einem Ereignis entfernt.</string>
+				<key>image</key>
+				<string>Hat %@ von einem Bild entfernt.</string>
+				<key>location</key>
+				<string>Hat %@ von einem Ort entfernt.</string>
+				<key>movie</key>
+				<string>Hat %@ von einem Film entfernt.</string>
+				<key>text</key>
+				<string>%@ aus „%@“ entfernt</string>
+				<key>walletOrder</key>
+				<string>Hat %@ von einer Wallet-Bestellung entfernt.</string>
+				<key>walletPass</key>
+				<string>Hat %@ von einer Wallet-Karte entfernt.</string>
+			</dict>
+		</dict>
+		<key>el</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Αντέδρασε με %@ σε ένα συνημμένο</string>
+				<key>audio</key>
+				<string>Αντέδρασε με %@ σε ένα ηχητικό μήνυμα</string>
+				<key>contact</key>
+				<string>Αντέδρασε με %@ σε μια επαφή</string>
+				<key>event</key>
+				<string>Αντέδρασε με %@ σε ένα γεγονός</string>
+				<key>image</key>
+				<string>Αντέδρασε με %@ σε μια εικόνα</string>
+				<key>location</key>
+				<string>Αντέδρασε με %@ σε μια τοποθεσία</string>
+				<key>movie</key>
+				<string>Αντέδρασε με %@ σε μια ταινία</string>
+				<key>text</key>
+				<string>Αντέδρασε με %@ σε «%@»</string>
+				<key>walletOrder</key>
+				<string>Αντέδρασε με %@ σε μια παραγγελία Πορτοφολιού</string>
+				<key>walletPass</key>
+				<string>Αντέδρασε με %@ σε ένα πάσο Πορτοφολιού</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Αφαίρεσε την αντίδραση %@ από ένα συνημμένο</string>
+				<key>audio</key>
+				<string>Αφαίρεσε την αντίδραση %@ από ένα ηχητικό μήνυμα</string>
+				<key>contact</key>
+				<string>Αφαίρεσε την αντίδραση %@ από μια επαφή</string>
+				<key>event</key>
+				<string>Αφαίρεσε την αντίδραση %@ από ένα γεγονός</string>
+				<key>image</key>
+				<string>Αφαίρεσε την αντίδραση %@ από μια εικόνα</string>
+				<key>location</key>
+				<string>Αφαίρεσε την αντίδραση %@ από μια τοποθεσία</string>
+				<key>movie</key>
+				<string>Αφαίρεσε την αντίδραση %@ από μια ταινία</string>
+				<key>text</key>
+				<string>Αφαίρεσε την αντίδραση «%@» από «%@»</string>
+				<key>walletOrder</key>
+				<string>Αφαίρεσε την αντίδραση %@ από μια παραγγελία Πορτοφολιού</string>
+				<key>walletPass</key>
+				<string>Αφαίρεσε την αντίδραση %@ από ένα πάσο Πορτοφολιού</string>
+			</dict>
+		</dict>
+		<key>en</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reacted %@ to an attachment</string>
+				<key>audio</key>
+				<string>Reacted %@ to an audio message</string>
+				<key>contact</key>
+				<string>Reacted %@ to a contact</string>
+				<key>event</key>
+				<string>Reacted %@ to an event</string>
+				<key>image</key>
+				<string>Reacted %@ to an image</string>
+				<key>location</key>
+				<string>Reacted %@ to a location</string>
+				<key>movie</key>
+				<string>Reacted %@ to a movie</string>
+				<key>text</key>
+				<string>Reacted %@ to “%@”</string>
+				<key>walletOrder</key>
+				<string>Reacted %@ to a Wallet order</string>
+				<key>walletPass</key>
+				<string>Reacted %@ to a Wallet pass</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Removed %@ from an attachment</string>
+				<key>audio</key>
+				<string>Removed %@ from an audio message</string>
+				<key>contact</key>
+				<string>Removed %@ from a contact</string>
+				<key>event</key>
+				<string>Removed %@ from an event</string>
+				<key>image</key>
+				<string>Removed %@ from an image</string>
+				<key>location</key>
+				<string>Removed %@ from a location</string>
+				<key>movie</key>
+				<string>Removed %@ from a movie</string>
+				<key>text</key>
+				<string>Removed %@ from “%@”</string>
+				<key>walletOrder</key>
+				<string>Removed %@ from a Wallet order</string>
+				<key>walletPass</key>
+				<string>Removed %@ from a Wallet pass</string>
+			</dict>
+		</dict>
+		<key>en_AU</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reacted %@ to an attachment</string>
+				<key>audio</key>
+				<string>Reacted %@ to an audio message</string>
+				<key>contact</key>
+				<string>Reacted %@ to a contact</string>
+				<key>event</key>
+				<string>Reacted %@ to an event</string>
+				<key>image</key>
+				<string>Reacted %@ to an image</string>
+				<key>location</key>
+				<string>Reacted %@ to a location</string>
+				<key>movie</key>
+				<string>Reacted %@ to a movie</string>
+				<key>text</key>
+				<string>Reacted %@ to “%@”</string>
+				<key>walletOrder</key>
+				<string>Reacted %@ to a Wallet order</string>
+				<key>walletPass</key>
+				<string>Reacted %@ to a Wallet pass</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Removed %@ from an attachment</string>
+				<key>audio</key>
+				<string>Removed %@ from an audio message</string>
+				<key>contact</key>
+				<string>Removed %@ from a contact</string>
+				<key>event</key>
+				<string>Removed %@ from an event</string>
+				<key>image</key>
+				<string>Removed %@ from an image</string>
+				<key>location</key>
+				<string>Removed %@ from a location</string>
+				<key>movie</key>
+				<string>Removed %@ from a movie</string>
+				<key>text</key>
+				<string>Removed %@ from “%@”</string>
+				<key>walletOrder</key>
+				<string>Removed %@ from a Wallet order</string>
+				<key>walletPass</key>
+				<string>Removed %@ from a Wallet pass</string>
+			</dict>
+		</dict>
+		<key>en_GB</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reacted %@ to an attachment</string>
+				<key>audio</key>
+				<string>Reacted %@ to an audio message</string>
+				<key>contact</key>
+				<string>Reacted %@ to a contact</string>
+				<key>event</key>
+				<string>Reacted %@ to an event</string>
+				<key>image</key>
+				<string>Reacted %@ to an image</string>
+				<key>location</key>
+				<string>Reacted %@ to a location</string>
+				<key>movie</key>
+				<string>Reacted %@ to a movie</string>
+				<key>text</key>
+				<string>Reacted %@ to “%@”</string>
+				<key>walletOrder</key>
+				<string>Reacted %@ to a Wallet order</string>
+				<key>walletPass</key>
+				<string>Reacted %@ to a Wallet pass</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Removed %@ from an attachment</string>
+				<key>audio</key>
+				<string>Removed %@ from an audio message</string>
+				<key>contact</key>
+				<string>Removed %@ from a contact</string>
+				<key>event</key>
+				<string>Removed %@ from an event</string>
+				<key>image</key>
+				<string>Removed %@ from an image</string>
+				<key>location</key>
+				<string>Removed %@ from a location</string>
+				<key>movie</key>
+				<string>Removed %@ from a movie</string>
+				<key>text</key>
+				<string>Removed %@ from “%@”</string>
+				<key>walletOrder</key>
+				<string>Removed %@ from a Wallet order</string>
+				<key>walletPass</key>
+				<string>Removed %@ from a Wallet pass</string>
+			</dict>
+		</dict>
+		<key>en_IN</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reacted %@ to an attachment</string>
+				<key>audio</key>
+				<string>Reacted %@ to an audio message</string>
+				<key>contact</key>
+				<string>Reacted %@ to a contact</string>
+				<key>event</key>
+				<string>Reacted %@ to an event</string>
+				<key>image</key>
+				<string>Reacted %@ to an image</string>
+				<key>location</key>
+				<string>Reacted %@ to a location</string>
+				<key>movie</key>
+				<string>Reacted %@ to a movie</string>
+				<key>text</key>
+				<string>Reacted %@ to “%@”</string>
+				<key>walletOrder</key>
+				<string>Reacted %@ to a Wallet order</string>
+				<key>walletPass</key>
+				<string>Reacted %@ to a Wallet pass</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Removed %@ from an attachment</string>
+				<key>audio</key>
+				<string>Removed %@ from an audio message</string>
+				<key>contact</key>
+				<string>Removed %@ from a contact</string>
+				<key>event</key>
+				<string>Removed %@ from an event</string>
+				<key>image</key>
+				<string>Removed %@ from an image</string>
+				<key>location</key>
+				<string>Removed %@ from a location</string>
+				<key>movie</key>
+				<string>Removed %@ from a movie</string>
+				<key>text</key>
+				<string>Removed %@ from “%@”</string>
+				<key>walletOrder</key>
+				<string>Removed %@ from a Wallet order</string>
+				<key>walletPass</key>
+				<string>Removed %@ from a Wallet pass</string>
+			</dict>
+		</dict>
+		<key>es</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Se ha reaccionado con %@ a un archivo adjunto.</string>
+				<key>audio</key>
+				<string>Se ha reaccionado con %@ a un mensaje de audio.</string>
+				<key>contact</key>
+				<string>Se ha reaccionado con %@ a un contacto.</string>
+				<key>event</key>
+				<string>Se ha reaccionado con %@ a un evento.</string>
+				<key>image</key>
+				<string>Se ha reaccionado con %@ a una imagen.</string>
+				<key>location</key>
+				<string>Se ha reaccionado con %@ a una ubicación.</string>
+				<key>movie</key>
+				<string>Se ha reaccionado con %@ a un vídeo.</string>
+				<key>text</key>
+				<string>Se ha reaccionado con %@ a “%@”</string>
+				<key>walletOrder</key>
+				<string>Se ha reaccionado con %@ a un pedido de la app Cartera.</string>
+				<key>walletPass</key>
+				<string>Se ha reaccionado con %@ a un pase de la app Cartera.</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Se ha eliminado %@ de un archivo adjunto.</string>
+				<key>audio</key>
+				<string>Se ha eliminado %@ de un mensaje de audio.</string>
+				<key>contact</key>
+				<string>Se ha eliminado %@ de un contacto.</string>
+				<key>event</key>
+				<string>Se ha eliminado %@ de un evento.</string>
+				<key>image</key>
+				<string>Se ha eliminado %@ de una imagen.</string>
+				<key>location</key>
+				<string>Se ha eliminado %@ de una ubicación.</string>
+				<key>movie</key>
+				<string>Se ha eliminado %@ de un vídeo.</string>
+				<key>text</key>
+				<string>Ha eliminado %@ de “%@”.</string>
+				<key>walletOrder</key>
+				<string>Se ha eliminado %@ de un pedido de la app Cartera.</string>
+				<key>walletPass</key>
+				<string>Se ha eliminado %@ de un pase de la app Cartera.</string>
+			</dict>
+		</dict>
+		<key>es_419</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reaccionó con %@ a un archivo adjunto</string>
+				<key>audio</key>
+				<string>Reaccionó con %@ a un mensaje de audio</string>
+				<key>contact</key>
+				<string>Reaccionó con %@ a un contacto</string>
+				<key>event</key>
+				<string>Reaccionó con %@ a un evento</string>
+				<key>image</key>
+				<string>Reaccionó con %@ a una imagen</string>
+				<key>location</key>
+				<string>Reaccionó con %@ a una ubicación</string>
+				<key>movie</key>
+				<string>Reaccionó con %@ a un video</string>
+				<key>text</key>
+				<string>Reaccionó con %@ a “%@”</string>
+				<key>walletOrder</key>
+				<string>Reaccionó con %@ a un pedido de Wallet</string>
+				<key>walletPass</key>
+				<string>Reaccionó con %@ a un pase de Wallet</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Eliminó %@ de un archivo adjunto</string>
+				<key>audio</key>
+				<string>Eliminó %@ de un mensaje de audio</string>
+				<key>contact</key>
+				<string>Eliminó %@ de un contacto</string>
+				<key>event</key>
+				<string>Eliminó %@ de un evento</string>
+				<key>image</key>
+				<string>Eliminó %@ de una imagen</string>
+				<key>location</key>
+				<string>Eliminó %@ de una ubicación</string>
+				<key>movie</key>
+				<string>Eliminó %@ de un video</string>
+				<key>text</key>
+				<string>Eliminó %@ de “%@”</string>
+				<key>walletOrder</key>
+				<string>Eliminó %@ de un pedido de Wallet</string>
+				<key>walletPass</key>
+				<string>Eliminó %@ de un pase de Wallet</string>
+			</dict>
+		</dict>
+		<key>es_US</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reaccionó con %@ a un archivo adjunto</string>
+				<key>audio</key>
+				<string>Reaccionó con %@ a un mensaje de audio</string>
+				<key>contact</key>
+				<string>Reaccionó con %@ a un contacto</string>
+				<key>event</key>
+				<string>Reaccionó con %@ a un evento</string>
+				<key>image</key>
+				<string>Reaccionó con %@ a una imagen</string>
+				<key>location</key>
+				<string>Reaccionó con %@ a una ubicación</string>
+				<key>movie</key>
+				<string>Reaccionó con %@ a un video</string>
+				<key>text</key>
+				<string>Reaccionó con %@ a “%@”</string>
+				<key>walletOrder</key>
+				<string>Reaccionó con %@ a un pedido de Wallet</string>
+				<key>walletPass</key>
+				<string>Reaccionó con %@ a un pase de Wallet</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Eliminó %@ de un archivo adjunto</string>
+				<key>audio</key>
+				<string>Eliminó %@ de un mensaje de audio</string>
+				<key>contact</key>
+				<string>Eliminó %@ de un contacto</string>
+				<key>event</key>
+				<string>Eliminó %@ de un evento</string>
+				<key>image</key>
+				<string>Eliminó %@ de una imagen</string>
+				<key>location</key>
+				<string>Eliminó %@ de una ubicación</string>
+				<key>movie</key>
+				<string>Eliminó %@ de un video</string>
+				<key>text</key>
+				<string>Eliminó %@ de “%@”</string>
+				<key>walletOrder</key>
+				<string>Eliminó %@ de un pedido de Wallet</string>
+				<key>walletPass</key>
+				<string>Eliminó %@ de un pase de Wallet</string>
+			</dict>
+		</dict>
+		<key>fi</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reagoi liitteeseen %@</string>
+				<key>audio</key>
+				<string>Reagoi ääniviestiin %@</string>
+				<key>contact</key>
+				<string>Reagoi yhteystietoon %@</string>
+				<key>event</key>
+				<string>Reagoi tapahtumaan %@</string>
+				<key>image</key>
+				<string>Reagoi kuvaan %@</string>
+				<key>location</key>
+				<string>Reagoi sijaintiin %@</string>
+				<key>movie</key>
+				<string>Reagoi elokuvaan %@</string>
+				<key>text</key>
+				<string>Reagoi %@ viestiin”%@”</string>
+				<key>walletOrder</key>
+				<string>Reagoi Lompakko-tilaukseen %@</string>
+				<key>walletPass</key>
+				<string>Reagoi Lompakko-korttiin %@</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Liitteestä poistettiin %@</string>
+				<key>audio</key>
+				<string>Ääniviestistä poistettiin %@</string>
+				<key>contact</key>
+				<string>Yhteystiedosta poistettiin %@</string>
+				<key>event</key>
+				<string>Tapahtumasta poistettiin %@</string>
+				<key>image</key>
+				<string>Kuvasta poistettiin %@</string>
+				<key>location</key>
+				<string>Sijainnista poistettiin %@</string>
+				<key>movie</key>
+				<string>Elokuvasta poistettiin %@</string>
+				<key>text</key>
+				<string>Poistettiin %@ viestistä ”%@”</string>
+				<key>walletOrder</key>
+				<string>Lompakko-tilauksesta poistettiin %@</string>
+				<key>walletPass</key>
+				<string>Lompakko-kortista poistettiin %@</string>
+			</dict>
+		</dict>
+		<key>fr</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>a réagi avec %@ à une pièce jointe.</string>
+				<key>audio</key>
+				<string>a réagi avec %@ à un message audio.</string>
+				<key>contact</key>
+				<string>a réagi avec %@ à un contact.</string>
+				<key>event</key>
+				<string>a réagi avec %@ à un évènement.</string>
+				<key>image</key>
+				<string>a réagi avec %@ à une image.</string>
+				<key>location</key>
+				<string>a réagi avec %@ à un lieu.</string>
+				<key>movie</key>
+				<string>a réagi avec %@ à une vidéo.</string>
+				<key>text</key>
+				<string>a réagi avec %@ à « %@ »</string>
+				<key>walletOrder</key>
+				<string>a réagi avec %@ à une commande Cartes.</string>
+				<key>walletPass</key>
+				<string>a réagi avec %@ à une carte Cartes.</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>a retiré %@ d’une pièce jointe.</string>
+				<key>audio</key>
+				<string>a retiré %@ d’un message audio.</string>
+				<key>contact</key>
+				<string>a retiré %@ d’un contact.</string>
+				<key>event</key>
+				<string>a retiré %@ d’un évènement.</string>
+				<key>image</key>
+				<string>a retiré %@ d’une image.</string>
+				<key>location</key>
+				<string>a retiré %@ d’un lieu.</string>
+				<key>movie</key>
+				<string>a retiré %@ d’une vidéo.</string>
+				<key>text</key>
+				<string>A retiré %@ de « %@ »</string>
+				<key>walletOrder</key>
+				<string>a retiré %@ d’une commande Cartes.</string>
+				<key>walletPass</key>
+				<string>a retiré %@ d’une carte Cartes.</string>
+			</dict>
+		</dict>
+		<key>fr_CA</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>A réagi %@ à une pièce jointe</string>
+				<key>audio</key>
+				<string>A réagi %@ à un message audio</string>
+				<key>contact</key>
+				<string>A réagi %@ à un contact</string>
+				<key>event</key>
+				<string>A réagi %@ à un événement</string>
+				<key>image</key>
+				<string>A réagi %@ à une image</string>
+				<key>location</key>
+				<string>A réagi %@ à un lieu</string>
+				<key>movie</key>
+				<string>A réagi %@ à un film</string>
+				<key>text</key>
+				<string>A réagi %@ à « %@ »</string>
+				<key>walletOrder</key>
+				<string>A réagi %@ à une commande Portefeuille</string>
+				<key>walletPass</key>
+				<string>A réagi %@ à une carte Portefeuille</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>a retiré la réaction %@ d’une pièce jointe</string>
+				<key>audio</key>
+				<string>a retiré la réaction %@ d’un message audio</string>
+				<key>contact</key>
+				<string>a retiré la réaction %@ d’un contact</string>
+				<key>event</key>
+				<string>a retiré la réaction %@ d’un événement</string>
+				<key>image</key>
+				<string>a retiré la réaction %@ d’une image</string>
+				<key>location</key>
+				<string>a retiré la réaction %@ d’un lieu</string>
+				<key>movie</key>
+				<string>a retiré la réaction %@ d’un film</string>
+				<key>text</key>
+				<string>a retiré la réaction %@ de « %@ »</string>
+				<key>walletOrder</key>
+				<string>a retiré la réaction %@ d’une commande Portefeuille</string>
+				<key>walletPass</key>
+				<string>a retiré la réaction %@ d’une carte Portefeuille</string>
+			</dict>
+		</dict>
+		<key>he</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>הגיב/ה עם %@ לקובץ מצורף</string>
+				<key>audio</key>
+				<string>הגיב/ה עם %@ להודעת שמע</string>
+				<key>contact</key>
+				<string>הגיב/ה עם %@ לאיש קשר</string>
+				<key>event</key>
+				<string>הגיב/ה עם %@ לאירוע</string>
+				<key>image</key>
+				<string>הגיב/ה עם %@ לתמונה</string>
+				<key>location</key>
+				<string>הגיב/ה עם %@ למיקום</string>
+				<key>movie</key>
+				<string>הגיב/ה עם %@ לסרטון</string>
+				<key>text</key>
+				<string>הגיב/ה עם %@ ל-״%@״</string>
+				<key>walletOrder</key>
+				<string>הגיב/ה עם %@ להזמנה ב״ארנק״</string>
+				<key>walletPass</key>
+				<string>הגיב/ה עם %@ לכרטיס של ״ארנק״</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>הסיר/ה %@ מקובץ מצורף</string>
+				<key>audio</key>
+				<string>הסיר/ה %@ מהודעת שמע</string>
+				<key>contact</key>
+				<string>הסיר/ה %@ מאיש קשר</string>
+				<key>event</key>
+				<string>הסיר/ה %@ מאירוע</string>
+				<key>image</key>
+				<string>הסיר/ה %@ מתמונה</string>
+				<key>location</key>
+				<string>הסיר/ה %@ ממיקום</string>
+				<key>movie</key>
+				<string>הסיר/ה %@ מסרטון</string>
+				<key>text</key>
+				<string>הסיר/ה %@ מההודעה ״%@״</string>
+				<key>walletOrder</key>
+				<string>הסיר/ה %@ מהזמנה ב״ארנק״</string>
+				<key>walletPass</key>
+				<string>הסיר/ה %@ מכרטיס של ״ארנק״</string>
+			</dict>
+		</dict>
+		<key>hi</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>अटैचमेंट पर %@ प्रतिक्रिया दी</string>
+				<key>audio</key>
+				<string>ऑडियो संदेश पर %@ प्रतिक्रिया दी</string>
+				<key>contact</key>
+				<string>संपर्क पर %@ प्रतिक्रिया दी</string>
+				<key>event</key>
+				<string>इवेंट पर %@ प्रतिक्रिया दी</string>
+				<key>image</key>
+				<string>इमेज पर %@ प्रतिक्रिया दी</string>
+				<key>location</key>
+				<string>स्थान पर %@ प्रतिक्रिया दी</string>
+				<key>movie</key>
+				<string>फ़िल्म पर %@ प्रतिक्रिया दी</string>
+				<key>text</key>
+				<string>“%@” पर %@ प्रतिक्रिया दी</string>
+				<key>walletOrder</key>
+				<string>वॉलेट ऑर्डर पर %@ प्रतिक्रिया दी</string>
+				<key>walletPass</key>
+				<string>वॉलेट पास पर %@ प्रतिक्रिया दी</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>%@ को अटैचमेंट से हटाया गया</string>
+				<key>audio</key>
+				<string>%@ को ऑडियो संदेश से हटाया गया</string>
+				<key>contact</key>
+				<string>%@ को संपर्क से हटाया गया</string>
+				<key>event</key>
+				<string>%@ को इवेंट से हटाया गया</string>
+				<key>image</key>
+				<string>%@ को इमेज से हटाया गया</string>
+				<key>location</key>
+				<string>%@ को स्थान से हटाया गया</string>
+				<key>movie</key>
+				<string>%@ को फ़िल्म से हटाया गया</string>
+				<key>text</key>
+				<string>“%1$@” से %2$@ को हटाया गया</string>
+				<key>walletOrder</key>
+				<string>%@ को वॉलेट ऑर्डर से हटाया गया</string>
+				<key>walletPass</key>
+				<string>%@ को वॉलेट पास से हटाया गया</string>
+			</dict>
+		</dict>
+		<key>hr</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Korisnik reagira s %@ na privitak</string>
+				<key>audio</key>
+				<string>Korisnik reagira s %@ na audio poruku</string>
+				<key>contact</key>
+				<string>Korisnik reagira s %@ na kontakt</string>
+				<key>event</key>
+				<string>Korisnik reagira s %@ na događaj</string>
+				<key>image</key>
+				<string>Korisnik reagira s %@ na sliku</string>
+				<key>location</key>
+				<string>Korisnik reagira s %@ na lokaciju</string>
+				<key>movie</key>
+				<string>Korisnik reagira s %@ na film</string>
+				<key>text</key>
+				<string>Reagira s “%@” na “%@”</string>
+				<key>walletOrder</key>
+				<string>Korisnik reagira s %@ na narudžbu Novčanika</string>
+				<key>walletPass</key>
+				<string>Korisnik reagira s %@ na propusnicu Novčanika</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Korisnik uklanja %@ iz privitka</string>
+				<key>audio</key>
+				<string>Korisnik uklanja %@ iz audio poruke</string>
+				<key>contact</key>
+				<string>Korisnik uklanja %@ iz kontakta</string>
+				<key>event</key>
+				<string>Korisnik uklanja %@ iz događaja</string>
+				<key>image</key>
+				<string>Korisnik uklanja %@ iz slike</string>
+				<key>location</key>
+				<string>Korisnik uklanja %@ iz lokacije</string>
+				<key>movie</key>
+				<string>Korisnik uklanja %@ iz filma</string>
+				<key>text</key>
+				<string>Uklanja %@ iz “%@”</string>
+				<key>walletOrder</key>
+				<string>Korisnik uklanja %@ iz narudžbe Novčanika</string>
+				<key>walletPass</key>
+				<string>Korisnik uklanja %@ iz propusnice Novčanika</string>
+			</dict>
+		</dict>
+		<key>hu</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>%@ reakciót fűzött hozzá egy melléklethez</string>
+				<key>audio</key>
+				<string>%@ reakciót fűzött hozzá egy hangüzenethez</string>
+				<key>contact</key>
+				<string>%@ reakciót fűzött hozzá egy kontakthoz</string>
+				<key>event</key>
+				<string>%@ reakciót fűzött hozzá egy eseményhez</string>
+				<key>image</key>
+				<string>%@ reakciót fűzött hozzá egy képhez</string>
+				<key>location</key>
+				<string>%@ reakciót fűzött hozzá egy helyhez</string>
+				<key>movie</key>
+				<string>%@ reakciót fűzött hozzá egy filmhez</string>
+				<key>text</key>
+				<string>%@ reakciót küldött a következőre: „%@”</string>
+				<key>walletOrder</key>
+				<string>%@ reakciót fűzött hozzá egy Tárca-rendeléshez</string>
+				<key>walletPass</key>
+				<string>%@ reakciót fűzött hozzá egy Tárca-jegyhez</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Eltávolította a %@ reakciót egy mellékletről</string>
+				<key>audio</key>
+				<string>Eltávolította a %@ reakciót egy hangüzenetről</string>
+				<key>contact</key>
+				<string>Eltávolította a %@ reakciót egy kontaktról</string>
+				<key>event</key>
+				<string>Eltávolította a %@ reakciót egy eseményről</string>
+				<key>image</key>
+				<string>Eltávolította a %@ reakciót egy képről</string>
+				<key>location</key>
+				<string>Eltávolította a %@ reakciót egy helyről</string>
+				<key>movie</key>
+				<string>Eltávolította a %@ reakciót egy filmről</string>
+				<key>text</key>
+				<string>Eltávolította a %@ reakciót a következőről: „%@”</string>
+				<key>walletOrder</key>
+				<string>Eltávolította a %@ reakciót egy Tárca-rendelésről</string>
+				<key>walletPass</key>
+				<string>Eltávolította a %@ reakciót egy Tárca-jegyről</string>
+			</dict>
+		</dict>
+		<key>id</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Menanggapi satu lampiran dengan %@</string>
+				<key>audio</key>
+				<string>Menanggapi satu pesan audio dengan %@</string>
+				<key>contact</key>
+				<string>Menanggapi satu kontak dengan %@</string>
+				<key>event</key>
+				<string>Menanggapi satu acara dengan %@</string>
+				<key>image</key>
+				<string>Menanggapi satu gambar dengan %@</string>
+				<key>location</key>
+				<string>Menanggapi satu lokasi dengan %@</string>
+				<key>movie</key>
+				<string>Menanggapi satu film dengan %@</string>
+				<key>text</key>
+				<string>Bereaksi %@ terhadap “%@”</string>
+				<key>walletOrder</key>
+				<string>Menanggapi satu pesanan Dompet dengan %@</string>
+				<key>walletPass</key>
+				<string>Menanggapi satu pass Dompet dengan %@</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Menghapus %@ dari satu lampiran</string>
+				<key>audio</key>
+				<string>Menghapus %@ dari satu pesan audio</string>
+				<key>contact</key>
+				<string>Menghapus %@ dari satu kontak</string>
+				<key>event</key>
+				<string>Menghapus %@ dari satu acara</string>
+				<key>image</key>
+				<string>Menghapus %@ dari satu gambar</string>
+				<key>location</key>
+				<string>Menghapus %@ dari satu lokasi</string>
+				<key>movie</key>
+				<string>Menghapus %@ dari satu film</string>
+				<key>text</key>
+				<string>Menghapus %@ dari “%@”</string>
+				<key>walletOrder</key>
+				<string>Menghapus %@ dari satu pesanan Dompet</string>
+				<key>walletPass</key>
+				<string>Menghapus %@ dari satu pass Dompet</string>
+			</dict>
+		</dict>
+		<key>it</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Ha reagito con %@ a un allegato</string>
+				<key>audio</key>
+				<string>Ha reagito con %@ a un messaggio audio</string>
+				<key>contact</key>
+				<string>Ha reagito con %@ a un contatto</string>
+				<key>event</key>
+				<string>Ha reagito con %@ a un evento</string>
+				<key>image</key>
+				<string>Ha reagito con %@ a un’immagine</string>
+				<key>location</key>
+				<string>Ha reagito con %@ a una posizione</string>
+				<key>movie</key>
+				<string>Ha reagito con %@ a un video</string>
+				<key>text</key>
+				<string>Ha reagito con %@ a “%@”</string>
+				<key>walletOrder</key>
+				<string>Ha reagito con %@ a un ordine di Wallet</string>
+				<key>walletPass</key>
+				<string>Ha reagito con %@ a un biglietto di Wallet</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Ha rimosso %@ da un allegato</string>
+				<key>audio</key>
+				<string>Ha rimosso %@ da un messaggio audio</string>
+				<key>contact</key>
+				<string>Ha rimosso %@ da un contatto</string>
+				<key>event</key>
+				<string>Ha rimosso %@ da un evento</string>
+				<key>image</key>
+				<string>Ha rimosso %@ da un’immagine</string>
+				<key>location</key>
+				<string>Ha rimosso %@ da una posizione</string>
+				<key>movie</key>
+				<string>Ha rimosso %@ da un video</string>
+				<key>text</key>
+				<string>Ha rimosso %@ da “%@”</string>
+				<key>walletOrder</key>
+				<string>Ha rimosso %@ da un ordine di Wallet</string>
+				<key>walletPass</key>
+				<string>Ha rimosso %@ da un biglietto di Wallet</string>
+			</dict>
+		</dict>
+		<key>ja</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>添付ファイルに %@ でリアクションしました</string>
+				<key>audio</key>
+				<string>オーディオメッセージに %@ でリアクションしました</string>
+				<key>contact</key>
+				<string>連絡先に %@ でリアクションしました</string>
+				<key>event</key>
+				<string>予定に %@ でリアクションしました</string>
+				<key>image</key>
+				<string>画像に %@ でリアクションしました</string>
+				<key>location</key>
+				<string>場所に %@ でリアクションしました</string>
+				<key>movie</key>
+				<string>ムービーに %@ でリアクションしました</string>
+				<key>text</key>
+				<string>“ %2$@ ”に %1$@ でリアクションしました</string>
+				<key>walletOrder</key>
+				<string>ウォレットの注文に %@ でリアクションしました</string>
+				<key>walletPass</key>
+				<string>ウォレットパスに %@ でリアクションしました</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>添付ファイルから %@ を削除しました</string>
+				<key>audio</key>
+				<string>オーディオメッセージから %@ を削除しました</string>
+				<key>contact</key>
+				<string>連絡先から %@ を削除しました</string>
+				<key>event</key>
+				<string>予定から %@ を削除しました</string>
+				<key>image</key>
+				<string>画像から %@ を削除しました</string>
+				<key>location</key>
+				<string>場所から %@ を削除しました</string>
+				<key>movie</key>
+				<string>ムービーから %@ を削除しました</string>
+				<key>text</key>
+				<string>“%2$@”から %1$@ を削除しました</string>
+				<key>walletOrder</key>
+				<string>ウォレットの注文から %@ を削除しました</string>
+				<key>walletPass</key>
+				<string>ウォレットパスから %@ を削除しました</string>
+			</dict>
+		</dict>
+		<key>kk</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Тіркемеге %@ деген жауап қайтарды</string>
+				<key>audio</key>
+				<string>Аудио хабарға %@ деген жауап қайтарды</string>
+				<key>contact</key>
+				<string>Контактіге %@ деген жауап қайтарды</string>
+				<key>event</key>
+				<string>Оқиғаға %@ деген жауап қайтарды</string>
+				<key>image</key>
+				<string>Кескінге %@ деген жауап қайтарды</string>
+				<key>location</key>
+				<string>Геолокацияға %@ деген жауап қайтарды</string>
+				<key>movie</key>
+				<string>Фильмге %@ деген жауап қайтарды</string>
+				<key>text</key>
+				<string>Мынаған %@ деген жауап қайтарды: «%@»</string>
+				<key>walletOrder</key>
+				<string>Wallet тапсырысына %@ деген жауап қайтарды</string>
+				<key>walletPass</key>
+				<string>Wallet картасына %@ деген жауап қайтарды</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Тіркемеден %@ белгісін алып тастады</string>
+				<key>audio</key>
+				<string>Аудио хабардан %@ белгісін алып тастады</string>
+				<key>contact</key>
+				<string>Контактіден %@ белгісін алып тастады</string>
+				<key>event</key>
+				<string>Оқиғадан %@ белгісін алып тастады</string>
+				<key>image</key>
+				<string>Кескіннен %@ белгісін алып тастады</string>
+				<key>location</key>
+				<string>Геолокациядан %@ белгісін алып тастады</string>
+				<key>movie</key>
+				<string>Фильмнен %@ белгісін алып тастады</string>
+				<key>text</key>
+				<string>«%2$@» дегеннен %1$@ алып тасталды</string>
+				<key>walletOrder</key>
+				<string>Wallet тапсырысынан %@ белгісін алып тастады</string>
+				<key>walletPass</key>
+				<string>Wallet картасынан %@ белгісін алып тастады</string>
+			</dict>
+		</dict>
+		<key>ko</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>첨부 파일에 %@ 표시로 반응함</string>
+				<key>audio</key>
+				<string>오디오 메시지에 %@ 표시로 반응함</string>
+				<key>contact</key>
+				<string>연락처에 %@ 표시로 반응함</string>
+				<key>event</key>
+				<string>이벤트에 %@ 표시로 반응함</string>
+				<key>image</key>
+				<string>이미지에 %@ 표시로 반응함</string>
+				<key>location</key>
+				<string>위치에 %@ 표시로 반응함</string>
+				<key>movie</key>
+				<string>동영상에 %@ 표시로 반응함</string>
+				<key>text</key>
+				<string>‘%2$@’에 %1$@ 표시로 반응함</string>
+				<key>walletOrder</key>
+				<string>지갑 내 주문에 %@ 표시로 반응함</string>
+				<key>walletPass</key>
+				<string>지갑 패스에 %@ 표시로 반응함</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>첨부 파일에서 %@ 표시 제거함</string>
+				<key>audio</key>
+				<string>오디오 메시지에서 %@ 표시 제거함</string>
+				<key>contact</key>
+				<string>연락처에서 %@ 표시 제거함</string>
+				<key>event</key>
+				<string>이벤트에서 %@ 표시 제거함</string>
+				<key>image</key>
+				<string>이미지에서 %@ 표시 제거함</string>
+				<key>location</key>
+				<string>위치에서 %@ 표시 제거함</string>
+				<key>movie</key>
+				<string>동영상에서 %@ 표시 제거함</string>
+				<key>text</key>
+				<string>‘%2$@’에서 %1$@ 표시 제거함</string>
+				<key>walletOrder</key>
+				<string>지갑 내 주문에서 %@ 표시 제거함</string>
+				<key>walletPass</key>
+				<string>지갑 패스에서 %@ 표시 제거함</string>
+			</dict>
+		</dict>
+		<key>lt</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Sureagavo %@ į priedą</string>
+				<key>audio</key>
+				<string>Sureagavo %@ į garso žinutę</string>
+				<key>contact</key>
+				<string>Sureagavo %@ į adresatą</string>
+				<key>event</key>
+				<string>Sureagavo %@ į įvykį</string>
+				<key>image</key>
+				<string>Sureagavo %@ į vaizdą</string>
+				<key>location</key>
+				<string>Sureagavo %@ į vietą</string>
+				<key>movie</key>
+				<string>Sureagavo %@ į filmą</string>
+				<key>text</key>
+				<string>sureaguota %@ į „%@“</string>
+				<key>walletOrder</key>
+				<string>Sureagavo %@ į „Piniginės“ užsakymą</string>
+				<key>walletPass</key>
+				<string>Sureagavo %@ į „Piniginės“ leidimą</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Pašalino %@ iš priedo</string>
+				<key>audio</key>
+				<string>Pašalino %@ iš garso žinutės</string>
+				<key>contact</key>
+				<string>Pašalino %@ iš adresato</string>
+				<key>event</key>
+				<string>Pašalino %@ iš įvykio</string>
+				<key>image</key>
+				<string>Pašalino %@ iš vaizdo</string>
+				<key>location</key>
+				<string>Pašalino %@ iš vietos</string>
+				<key>movie</key>
+				<string>Pašalino %@ iš filmo</string>
+				<key>text</key>
+				<string>Pašalino „%@“ iš „%@“</string>
+				<key>walletOrder</key>
+				<string>Pašalino %@ iš „Piniginės“ užsakymo</string>
+				<key>walletPass</key>
+				<string>Pašalino %@ iš „Piniginės“ leidimo</string>
+			</dict>
+		</dict>
+		<key>ms</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Memberi reaksi %@ pada lampiran</string>
+				<key>audio</key>
+				<string>Memberi reaksi %@ pada mesej audio</string>
+				<key>contact</key>
+				<string>Memberi reaksi %@ pada kenalan</string>
+				<key>event</key>
+				<string>Memberi reaksi %@ pada peristiwa</string>
+				<key>image</key>
+				<string>Memberi reaksi %@ pada imej</string>
+				<key>location</key>
+				<string>Memberi reaksi %@ pada lokasi</string>
+				<key>movie</key>
+				<string>Memberi reaksi %@ pada filem</string>
+				<key>text</key>
+				<string>Memberi reaksi %@ kepada “%@”</string>
+				<key>walletOrder</key>
+				<string>Memberi reaksi %@ pada pesanan Wallet</string>
+				<key>walletPass</key>
+				<string>Memberi reaksi %@ pada pas Wallet</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Mengeluarkan %@ daripada lampiran</string>
+				<key>audio</key>
+				<string>Mengeluarkan %@ daripada mesej audio</string>
+				<key>contact</key>
+				<string>Mengeluarkan %@ daripada kenalan</string>
+				<key>event</key>
+				<string>Mengeluarkan %@ daripada peristiwa</string>
+				<key>image</key>
+				<string>Mengeluarkan %@ daripada imej</string>
+				<key>location</key>
+				<string>Mengeluarkan %@ daripada lokasi</string>
+				<key>movie</key>
+				<string>Mengeluarkan %@ daripada filem</string>
+				<key>text</key>
+				<string>Mengeluarkan %@ daripada “%@”</string>
+				<key>walletOrder</key>
+				<string>Mengeluarkan %@ daripada pesanan Wallet</string>
+				<key>walletPass</key>
+				<string>Mengeluarkan %@ daripada pas Wallet</string>
+			</dict>
+		</dict>
+		<key>nl</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reageerde met %@ op een bijlage</string>
+				<key>audio</key>
+				<string>Reageerde met %@ op een audiobericht</string>
+				<key>contact</key>
+				<string>Reageerde met %@ op een contact</string>
+				<key>event</key>
+				<string>Reageerde met %@ op een activiteit</string>
+				<key>image</key>
+				<string>Reageerde met %@ op een afbeelding</string>
+				<key>location</key>
+				<string>Reageerde met %@ op een locatie</string>
+				<key>movie</key>
+				<string>Reageerde met %@ op een film</string>
+				<key>text</key>
+				<string>Reageerde met %@ op '%@'</string>
+				<key>walletOrder</key>
+				<string>Reageerde met %@ op een Wallet-bestelling</string>
+				<key>walletPass</key>
+				<string>Reageerde met %@ op een Wallet-kaart</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Verwijderde %@ uit een bijlage</string>
+				<key>audio</key>
+				<string>Verwijderde %@ uit een audiobericht</string>
+				<key>contact</key>
+				<string>Verwijderde %@ uit een contact</string>
+				<key>event</key>
+				<string>Verwijderde %@ uit een activiteit</string>
+				<key>image</key>
+				<string>Verwijderde %@ uit een afbeelding</string>
+				<key>location</key>
+				<string>Verwijderde %@ uit een locatie</string>
+				<key>movie</key>
+				<string>Verwijderde %@ uit een film</string>
+				<key>text</key>
+				<string>Verwijderde %@ uit '%@'</string>
+				<key>walletOrder</key>
+				<string>Verwijderde %@ uit een Wallet-bestelling</string>
+				<key>walletPass</key>
+				<string>Verwijderde %@ uit een Wallet-kaart</string>
+			</dict>
+		</dict>
+		<key>no</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reagerte med %@ på et vedlegg</string>
+				<key>audio</key>
+				<string>Reagerte med %@ på en lydmelding</string>
+				<key>contact</key>
+				<string>Reagerte med %@ på en kontakt</string>
+				<key>event</key>
+				<string>Reagerte med %@ på et arrangement</string>
+				<key>image</key>
+				<string>Reagerte med %@ på et bilde</string>
+				<key>location</key>
+				<string>Reagerte med %@ på en posisjon</string>
+				<key>movie</key>
+				<string>Reagerte med %@ på en film</string>
+				<key>text</key>
+				<string>Reagerte med %@ på «%@»</string>
+				<key>walletOrder</key>
+				<string>Reagerte med %@ på en Lommebok-bestilling</string>
+				<key>walletPass</key>
+				<string>Reagerte med %@ på et Lommebok-kort</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Fjernet %@ fra et vedlegg</string>
+				<key>audio</key>
+				<string>Fjernet %@ fra en lydmelding</string>
+				<key>contact</key>
+				<string>Fjernet %@ fra en kontakt</string>
+				<key>event</key>
+				<string>Fjernet %@ fra et arrangement</string>
+				<key>image</key>
+				<string>Fjernet %@ fra et bilde</string>
+				<key>location</key>
+				<string>Fjernet %@ fra en posisjon</string>
+				<key>movie</key>
+				<string>Fjernet %@ fra en film</string>
+				<key>text</key>
+				<string>Fjernet %@ fra «%@»</string>
+				<key>walletOrder</key>
+				<string>Fjernet %@ fra en Lommebok-bestilling</string>
+				<key>walletPass</key>
+				<string>Fjernet %@ fra et Lommebok-kort</string>
+			</dict>
+		</dict>
+		<key>pl</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Dodano „%@” do załącznika</string>
+				<key>audio</key>
+				<string>Dodano „%@” do wiadomości audio</string>
+				<key>contact</key>
+				<string>Dodano „%@” do kontaktu</string>
+				<key>event</key>
+				<string>Dodano „%@” do wydarzenia</string>
+				<key>image</key>
+				<string>Dodano „%@” do obrazka</string>
+				<key>location</key>
+				<string>Dodano „%@” do miejsca</string>
+				<key>movie</key>
+				<string>Dodano „%@” do filmu</string>
+				<key>text</key>
+				<string>Dodaje reakcję (%@) do „%@”</string>
+				<key>walletOrder</key>
+				<string>Dodano „%@” do zamówienia w Portfelu</string>
+				<key>walletPass</key>
+				<string>Dodano „%@” do karty w Portfelu</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Usunięto „%@” z załącznika</string>
+				<key>audio</key>
+				<string>Usunięto „%@” z wiadomości audio</string>
+				<key>contact</key>
+				<string>Usunięto „%@” z kontaktu</string>
+				<key>event</key>
+				<string>Usunięto „%@” z wydarzenia</string>
+				<key>image</key>
+				<string>Usunięto „%@” z obrazka</string>
+				<key>location</key>
+				<string>Usunięto „%@” z miejsca</string>
+				<key>movie</key>
+				<string>Usunięto „%@” z filmu</string>
+				<key>text</key>
+				<string>Usuwa reakcję (%@) z „%@”</string>
+				<key>walletOrder</key>
+				<string>Usunięto „%@” z zamówienia w Portfelu</string>
+				<key>walletPass</key>
+				<string>Usunięto „%@” z karty w Portfelu</string>
+			</dict>
+		</dict>
+		<key>pt</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reagiu com %@ a um anexo</string>
+				<key>audio</key>
+				<string>Reagiu com %@ a uma mensagem de áudio</string>
+				<key>contact</key>
+				<string>Reagiu com %@ a um contato</string>
+				<key>event</key>
+				<string>Reagiu com %@ a um evento</string>
+				<key>image</key>
+				<string>Reagiu com %@ a uma imagem</string>
+				<key>location</key>
+				<string>Reagiu com %@ a uma localização</string>
+				<key>movie</key>
+				<string>Reagiu com %@ a um filme</string>
+				<key>text</key>
+				<string>Reagiu com %@ a “%@”</string>
+				<key>walletOrder</key>
+				<string>Reagiu com %@ a um pedido do app Carteira</string>
+				<key>walletPass</key>
+				<string>Reagiu com %@ a um tíquete do app Carteira</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Removeu %@ de um anexo</string>
+				<key>audio</key>
+				<string>Removeu %@ de uma mensagem de áudio</string>
+				<key>contact</key>
+				<string>Removeu %@ de um contato</string>
+				<key>event</key>
+				<string>Removeu %@ de um evento</string>
+				<key>image</key>
+				<string>Removeu %@ de uma imagem</string>
+				<key>location</key>
+				<string>Removeu %@ de uma localização</string>
+				<key>movie</key>
+				<string>Removeu %@ de um filme</string>
+				<key>text</key>
+				<string>Removeu %@ de “%@”</string>
+				<key>walletOrder</key>
+				<string>Removeu %@ de um pedido do app Carteira</string>
+				<key>walletPass</key>
+				<string>Removeu %@ de um tíquete do app Carteira</string>
+			</dict>
+		</dict>
+		<key>pt_PT</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reagiu com %@ a um anexo</string>
+				<key>audio</key>
+				<string>Reagiu com %@ a uma mensagem de áudio</string>
+				<key>contact</key>
+				<string>Reagiu com %@ a um contacto</string>
+				<key>event</key>
+				<string>Reagiu com %@ a um evento</string>
+				<key>image</key>
+				<string>Reagiu com %@ a uma imagem</string>
+				<key>location</key>
+				<string>Reagiu com %@ a uma localização</string>
+				<key>movie</key>
+				<string>Reagiu com %@ a um vídeo</string>
+				<key>text</key>
+				<string>Reagiu com “%@” a “%@”</string>
+				<key>walletOrder</key>
+				<string>Reagiu com %@ a uma encomenda da aplicação Carteira</string>
+				<key>walletPass</key>
+				<string>Reagiu com %@ a um cartão da aplicação Carteira</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Removeu %@ de um anexo</string>
+				<key>audio</key>
+				<string>Removeu %@ de uma mensagem de áudio</string>
+				<key>contact</key>
+				<string>Removeu %@ de um contacto</string>
+				<key>event</key>
+				<string>Removeu %@ de um evento</string>
+				<key>image</key>
+				<string>Removeu %@ de uma imagem</string>
+				<key>location</key>
+				<string>Removeu %@ de uma localização</string>
+				<key>movie</key>
+				<string>Removeu %@ de um vídeo</string>
+				<key>text</key>
+				<string>Removeu %@ de “%@”</string>
+				<key>walletOrder</key>
+				<string>Removeu %@ de uma encomenda da aplicação Carteira</string>
+				<key>walletPass</key>
+				<string>Removeu %@ de um cartão da aplicação Carteira</string>
+			</dict>
+		</dict>
+		<key>ro</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>A reacționat cu %@ la un fișier atașat</string>
+				<key>audio</key>
+				<string>A reacționat cu %@ la un mesaj audio</string>
+				<key>contact</key>
+				<string>A reacționat cu %@ la un contact</string>
+				<key>event</key>
+				<string>A reacționat cu %@ la un eveniment</string>
+				<key>image</key>
+				<string>A reacționat cu %@ la o imagine</string>
+				<key>location</key>
+				<string>A reacționat cu %@ la o localizare</string>
+				<key>movie</key>
+				<string>A reacționat cu %@ la un film</string>
+				<key>text</key>
+				<string>A reacționat cu %@ la “%@”</string>
+				<key>walletOrder</key>
+				<string>A reacționat cu %@ la o comandă din Portofel</string>
+				<key>walletPass</key>
+				<string>A reacționat cu %@ la un tichet Portofel</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>A eliminat %@ de la un fișier atașat</string>
+				<key>audio</key>
+				<string>A eliminat %@ de la un mesaj audio</string>
+				<key>contact</key>
+				<string>A eliminat %@ de la un contact</string>
+				<key>event</key>
+				<string>A eliminat %@ de la un eveniment</string>
+				<key>image</key>
+				<string>A eliminat %@ de la o imagine</string>
+				<key>location</key>
+				<string>A eliminat %@ de la o localizare</string>
+				<key>movie</key>
+				<string>A eliminat %@ de la un film</string>
+				<key>text</key>
+				<string>A eliminat %@ pentru “%@”</string>
+				<key>walletOrder</key>
+				<string>A eliminat %@ de la o comandă din Portofel</string>
+				<key>walletPass</key>
+				<string>A eliminat %@ de la un tichet Portofel</string>
+			</dict>
+		</dict>
+		<key>ru</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Добавлена реакция %@ на вложение</string>
+				<key>audio</key>
+				<string>Добавлена реакция %@ на аудиосообщение</string>
+				<key>contact</key>
+				<string>Добавлена реакция %@ на контакт</string>
+				<key>event</key>
+				<string>Добавлена реакция %@ на событие</string>
+				<key>image</key>
+				<string>Добавлена реакция %@ на изображение</string>
+				<key>location</key>
+				<string>Добавлена реакция %@ на геопозицию</string>
+				<key>movie</key>
+				<string>Добавлена реакция %@ на фильм</string>
+				<key>text</key>
+				<string>Отреагировал(а) %@ на сообщение «%@»</string>
+				<key>walletOrder</key>
+				<string>Добавлена реакция %@ на заказ в Wallet</string>
+				<key>walletPass</key>
+				<string>Добавлена реакция %@ на карту Wallet</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Реакция %@ убрана с вложения</string>
+				<key>audio</key>
+				<string>Реакция %@ убрана с аудиосообщения</string>
+				<key>contact</key>
+				<string>Реакция %@ убрана с контакта</string>
+				<key>event</key>
+				<string>Реакция %@ убрана с события</string>
+				<key>image</key>
+				<string>Реакция %@ убрана с изображения</string>
+				<key>location</key>
+				<string>Реакция %@ убрана с геопозиции</string>
+				<key>movie</key>
+				<string>Реакция %@ убрана с фильма</string>
+				<key>text</key>
+				<string>Убирает реакцию %@ с сообщения «%@»</string>
+				<key>walletOrder</key>
+				<string>Реакция %@ убрана с заказа в Wallet</string>
+				<key>walletPass</key>
+				<string>Реакция %@ убрана с карты Wallet</string>
+			</dict>
+		</dict>
+		<key>sk</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Na prílohu bola pridaná reakcia %@</string>
+				<key>audio</key>
+				<string>Na audiosprávu bola pridaná reakcia %@</string>
+				<key>contact</key>
+				<string>Na kontakt bola pridaná reakcia %@</string>
+				<key>event</key>
+				<string>Na udalosť bola pridaná reakcia %@</string>
+				<key>image</key>
+				<string>Na obrázok bola pridaná reakcia %@</string>
+				<key>location</key>
+				<string>Na polohu bola pridaná reakcia %@</string>
+				<key>movie</key>
+				<string>Na film bola pridaná reakcia %@</string>
+				<key>text</key>
+				<string>Pridaná reakcia %@ na „%@“</string>
+				<key>walletOrder</key>
+				<string>Na objednávku v Peňaženke bola pridaná reakcia %@</string>
+				<key>walletPass</key>
+				<string>Na lístok v Peňaženke bola pridaná reakcia %@</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Z prílohy bola odstránená reakcia %@</string>
+				<key>audio</key>
+				<string>Z audiosprávy bola odstránená reakcia %@</string>
+				<key>contact</key>
+				<string>Z kontaktu bola odstránená reakcia %@</string>
+				<key>event</key>
+				<string>Z udalosti bola odstránená reakcia %@</string>
+				<key>image</key>
+				<string>Z obrázka bola odstránená reakcia %@</string>
+				<key>location</key>
+				<string>Z polohy bola odstránená reakcia %@</string>
+				<key>movie</key>
+				<string>Z filmu bola odstránená reakcia %@</string>
+				<key>text</key>
+				<string>Odstraňuje reakciu %@ z „%@“</string>
+				<key>walletOrder</key>
+				<string>Z objednávky v Peňaženke bola odstránená reakcia %@</string>
+				<key>walletPass</key>
+				<string>Z lístka v Peňaženke bola odstránená reakcia %@</string>
+			</dict>
+		</dict>
+		<key>sl</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Odziv na prilogo: %@</string>
+				<key>audio</key>
+				<string>Odziv na zvočno sporočilo: %@</string>
+				<key>contact</key>
+				<string>Odziv na stik: %@</string>
+				<key>event</key>
+				<string>Odziv na dogodek: %@</string>
+				<key>image</key>
+				<string>Odziv na sliko: %@</string>
+				<key>location</key>
+				<string>Odziv na lokacijo: %@</string>
+				<key>movie</key>
+				<string>Odziv na film: %@</string>
+				<key>text</key>
+				<string>Se je na %@ odzval(-a) s/z “%@”</string>
+				<key>walletOrder</key>
+				<string>Odziv na naročilo v Denarnici: %@</string>
+				<key>walletPass</key>
+				<string>Odziv na prepustnico za Denarnico: %@</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>S priloge je bila odstranjena oznaka %@</string>
+				<key>audio</key>
+				<string>Z zvočnega sporočila je bila odstranjena oznaka %@</string>
+				<key>contact</key>
+				<string>S stika je bila odstranjena oznaka %@</string>
+				<key>event</key>
+				<string>Z dogodka je bila odstranjena oznaka %@</string>
+				<key>image</key>
+				<string>S slike je bila odstranjena oznaka %@</string>
+				<key>location</key>
+				<string>Z lokacije je bila odstranjena oznaka %@</string>
+				<key>movie</key>
+				<string>S filma je bila odstranjena oznaka %@</string>
+				<key>text</key>
+				<string>Odstranil(-a) %@ iz besedila »%@«</string>
+				<key>walletOrder</key>
+				<string>Z naročila v Denarnici je bila odstranjena oznaka %@</string>
+				<key>walletPass</key>
+				<string>S prepustnice za Denarnico je bila odstranjena oznaka %@</string>
+			</dict>
+		</dict>
+		<key>sv</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Reagerade med %@ på en bilaga</string>
+				<key>audio</key>
+				<string>Reagerade med %@ på ett ljudmeddelande</string>
+				<key>contact</key>
+				<string>Reagerade med %@ på en kontakt</string>
+				<key>event</key>
+				<string>Reagerade med %@ på en händelse</string>
+				<key>image</key>
+				<string>Reagerade med %@ på en bild</string>
+				<key>location</key>
+				<string>Reagerade med %@ på en plats</string>
+				<key>movie</key>
+				<string>Reagerade med %@ på en film</string>
+				<key>text</key>
+				<string>reagerade med %@ på ”%@”</string>
+				<key>walletOrder</key>
+				<string>Reagerade med %@ på en Plånbok-beställning</string>
+				<key>walletPass</key>
+				<string>Reagerade med %@ på ett Plånbok-kort</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Tog bort %@ från en bilaga</string>
+				<key>audio</key>
+				<string>Tog bort %@ från ett ljudmeddelande</string>
+				<key>contact</key>
+				<string>Tog bort %@ från en kontakt</string>
+				<key>event</key>
+				<string>Tog bort %@ från en händelse</string>
+				<key>image</key>
+				<string>Tog bort %@ från en bild</string>
+				<key>location</key>
+				<string>Tog bort %@ från en plats</string>
+				<key>movie</key>
+				<string>Tog bort %@ från en film</string>
+				<key>text</key>
+				<string>Tog bort %@ från ”%@”</string>
+				<key>walletOrder</key>
+				<string>Tog bort %@ från en Plånbok-beställning</string>
+				<key>walletPass</key>
+				<string>Tog bort %@ från ett Plånbok-kort</string>
+			</dict>
+		</dict>
+		<key>th</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>โต้ตอบด้วย %@ กับไฟล์แนบ</string>
+				<key>audio</key>
+				<string>โต้ตอบด้วย %@ กับข้อความเสียง</string>
+				<key>contact</key>
+				<string>โต้ตอบด้วย %@ กับรายชื่อ</string>
+				<key>event</key>
+				<string>โต้ตอบด้วย %@ กับกิจกรรม</string>
+				<key>image</key>
+				<string>โต้ตอบด้วย %@ กับภาพ</string>
+				<key>location</key>
+				<string>โต้ตอบด้วย %@ กับตำแหน่งที่ตั้ง</string>
+				<key>movie</key>
+				<string>โต้ตอบด้วย %@ กับภาพยนตร์</string>
+				<key>text</key>
+				<string>โต้ตอบด้วย %@ กับ “%@”</string>
+				<key>walletOrder</key>
+				<string>โต้ตอบด้วย %@ กับคำสั่งซื้อในกระเป๋าสตางค์</string>
+				<key>walletPass</key>
+				<string>โต้ตอบด้วย %@ กับบัตรกระเป๋าสตางค์</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>เอา %@ ออกจากไฟล์แนบ</string>
+				<key>audio</key>
+				<string>เอา %@ ออกจากข้อความเสียง</string>
+				<key>contact</key>
+				<string>เอา %@ ออกจากรายชื่อ</string>
+				<key>event</key>
+				<string>เอา %@ ออกจากกิจกรรม</string>
+				<key>image</key>
+				<string>เอา %@ ออกจากภาพ</string>
+				<key>location</key>
+				<string>เอา %@ ออกจากตำแหน่งที่ตั้ง</string>
+				<key>movie</key>
+				<string>เอา %@ ออกจากภาพยนตร์</string>
+				<key>text</key>
+				<string>เอา %@ ออกจาก “%@”</string>
+				<key>walletOrder</key>
+				<string>เอา %@ ออกจากคำสั่งซื้อในกระเป๋าสตางค์</string>
+				<key>walletPass</key>
+				<string>เอา %@ ออกจากบัตรกระเป๋าสตางค์</string>
+			</dict>
+		</dict>
+		<key>tr</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Bir ilişiğe %@ tepkisi verildi</string>
+				<key>audio</key>
+				<string>Bir sesli mesaja %@ tepkisi verildi</string>
+				<key>contact</key>
+				<string>Bir kişiye %@ tepkisi verildi</string>
+				<key>event</key>
+				<string>Bir etkinliğe %@ tepkisi verildi</string>
+				<key>image</key>
+				<string>Bir görüntüye %@ tepkisi verildi</string>
+				<key>location</key>
+				<string>Bir konuma %@ tepkisi verildi</string>
+				<key>movie</key>
+				<string>Bir filme %@ tepkisi verildi</string>
+				<key>text</key>
+				<string>“%2$@” için %1$@ tepkisi verildi</string>
+				<key>walletOrder</key>
+				<string>Bir Cüzdan siparişine %@ tepkisi verildi</string>
+				<key>walletPass</key>
+				<string>Bir Cüzdan kartına %@ tepkisi verildi</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Bir ilişikten %@ tepkisi silindi</string>
+				<key>audio</key>
+				<string>Bir sesli mesajdan %@ tepkisi silindi</string>
+				<key>contact</key>
+				<string>Bir kişiden %@ tepkisi silindi</string>
+				<key>event</key>
+				<string>Bir etkinlikten %@ tepkisi silindi</string>
+				<key>image</key>
+				<string>Bir görüntüden %@ tepkisi silindi</string>
+				<key>location</key>
+				<string>Bir konumdan %@ tepkisi silindi</string>
+				<key>movie</key>
+				<string>Bir filmden %@ tepkisi silindi</string>
+				<key>text</key>
+				<string>“%2$@” mesajından %1$@ tepkisi silindi</string>
+				<key>walletOrder</key>
+				<string>Bir Cüzdan siparişinden %@ tepkisi silindi</string>
+				<key>walletPass</key>
+				<string>Bir Cüzdan kartından %@ tepkisi silindi</string>
+			</dict>
+		</dict>
+		<key>uk</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Реагує «%@» на вкладення</string>
+				<key>audio</key>
+				<string>Реагує «%@» на аудіоповідомлення</string>
+				<key>contact</key>
+				<string>Реагує «%@» на контакт</string>
+				<key>event</key>
+				<string>Реагує «%@» на подію</string>
+				<key>image</key>
+				<string>Реагує «%@» на зображення</string>
+				<key>location</key>
+				<string>Реагує «%@» на геопозицію</string>
+				<key>movie</key>
+				<string>Реагує «%@» на фільм</string>
+				<key>text</key>
+				<string>Реагує з «%@» на «%@»</string>
+				<key>walletOrder</key>
+				<string>Реагує «%@» на замовлення d Гаманці</string>
+				<key>walletPass</key>
+				<string>Реагує «%@» на картку Гаманця</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Вилучає «%@» із вкладення</string>
+				<key>audio</key>
+				<string>Вилучає «%@» з аудіоповідомлення</string>
+				<key>contact</key>
+				<string>Вилучає «%@» з контакту</string>
+				<key>event</key>
+				<string>Вилучає «%@» з події</string>
+				<key>image</key>
+				<string>Вилучає «%@» із зображення</string>
+				<key>location</key>
+				<string>Вилучає «%@» з геопозиції</string>
+				<key>movie</key>
+				<string>Вилучає «%@» з фільму</string>
+				<key>text</key>
+				<string>вилучає «%@» з «%@»</string>
+				<key>walletOrder</key>
+				<string>Вилучає «%@» із замовлення в Гаманці</string>
+				<key>walletPass</key>
+				<string>Вилучає «%@» з картки Гаманця</string>
+			</dict>
+		</dict>
+		<key>vi</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>Đã tương tác %@ đối với một tệp đính kèm</string>
+				<key>audio</key>
+				<string>Đã tương tác %@ đối với một tin nhắn âm thanh</string>
+				<key>contact</key>
+				<string>Đã tương tác %@ đối với một liên hệ</string>
+				<key>event</key>
+				<string>Đã tương tác %@ đối với một sự kiện</string>
+				<key>image</key>
+				<string>Đã tương tác %@ đối với một hình ảnh</string>
+				<key>location</key>
+				<string>Đã tương tác %@ đối với một vị trí</string>
+				<key>movie</key>
+				<string>Đã tương tác %@ đối với một phim</string>
+				<key>text</key>
+				<string>Đã tương tác %@ cho “%@”</string>
+				<key>walletOrder</key>
+				<string>Đã tương tác %@ đối với một đơn hàng trong Ví</string>
+				<key>walletPass</key>
+				<string>Đã tương tác %@ đối với một thẻ trong Ví</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>Đã xóa %@ khỏi một tệp đính kèm</string>
+				<key>audio</key>
+				<string>Đã xóa %@ khỏi một tin nhắn âm thanh</string>
+				<key>contact</key>
+				<string>Đã xóa %@ khỏi một liên hệ</string>
+				<key>event</key>
+				<string>Đã xóa %@ khỏi một sự kiện</string>
+				<key>image</key>
+				<string>Đã xóa %@ khỏi một hình ảnh</string>
+				<key>location</key>
+				<string>Đã xóa %@ khỏi một vị trí</string>
+				<key>movie</key>
+				<string>Đã xóa %@ khỏi một phim</string>
+				<key>text</key>
+				<string>Đã xóa %@ khỏi “%@”</string>
+				<key>walletOrder</key>
+				<string>Đã xóa %@ khỏi một đơn hàng trong Ví</string>
+				<key>walletPass</key>
+				<string>Đã xóa %@ khỏi một thẻ trong Ví</string>
+			</dict>
+		</dict>
+		<key>zh_CN</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>对附件回应了%@</string>
+				<key>audio</key>
+				<string>对音频信息回应了%@</string>
+				<key>contact</key>
+				<string>对联系信息回应了%@</string>
+				<key>event</key>
+				<string>对日程回应了%@</string>
+				<key>image</key>
+				<string>对图像回应了%@</string>
+				<key>location</key>
+				<string>对位置回应了%@</string>
+				<key>movie</key>
+				<string>对影片回应了%@</string>
+				<key>text</key>
+				<string>对“%2$@”回应了%1$@</string>
+				<key>walletOrder</key>
+				<string>对“钱包”订单回应了%@</string>
+				<key>walletPass</key>
+				<string>对“钱包”凭证回应了%@</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>收回了对附件的%@</string>
+				<key>audio</key>
+				<string>收回了对音频信息的%@</string>
+				<key>contact</key>
+				<string>收回了对联系信息的%@</string>
+				<key>event</key>
+				<string>收回了对日程的%@</string>
+				<key>image</key>
+				<string>收回了对图像的%@</string>
+				<key>location</key>
+				<string>收回了对位置的%@</string>
+				<key>movie</key>
+				<string>收回了对影片的%@</string>
+				<key>text</key>
+				<string>收回了对“%2$@”的%1$@</string>
+				<key>walletOrder</key>
+				<string>收回了对“钱包”订单的%@</string>
+				<key>walletPass</key>
+				<string>收回了对“钱包”凭证的%@</string>
+			</dict>
+		</dict>
+		<key>zh_HK</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>已向一個附件回應%@</string>
+				<key>audio</key>
+				<string>已向一個語音訊息回應%@</string>
+				<key>contact</key>
+				<string>已向一個聯絡人回應%@</string>
+				<key>event</key>
+				<string>已向一個行程回應%@</string>
+				<key>image</key>
+				<string>已向一個影像回應%@</string>
+				<key>location</key>
+				<string>已向一個位置回應%@</string>
+				<key>movie</key>
+				<string>已向一段影片回應%@</string>
+				<key>text</key>
+				<string>已向「%2$@」回應%1$@</string>
+				<key>walletOrder</key>
+				<string>已向一張「銀包」訂單回應%@</string>
+				<key>walletPass</key>
+				<string>已向一張「銀包」票證回應%@</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>已從一個附件移除%@</string>
+				<key>audio</key>
+				<string>已從一個語音訊息移除%@</string>
+				<key>contact</key>
+				<string>已從一個聯絡人移除%@</string>
+				<key>event</key>
+				<string>已從一個行程移除%@</string>
+				<key>image</key>
+				<string>已從一個影像移除%@</string>
+				<key>location</key>
+				<string>已從一個位置移除%@</string>
+				<key>movie</key>
+				<string>已從一段影片移除%@</string>
+				<key>text</key>
+				<string>已從「%2$@」移除%1$@</string>
+				<key>walletOrder</key>
+				<string>已從一張「銀包」訂單移除%@</string>
+				<key>walletPass</key>
+				<string>已從一張「銀包」票證移除%@</string>
+			</dict>
+		</dict>
+		<key>zh_TW</key>
+		<dict>
+			<key>add</key>
+			<dict>
+				<key>attachment</key>
+				<string>對附件回應%@</string>
+				<key>audio</key>
+				<string>對語音訊息回應%@</string>
+				<key>contact</key>
+				<string>對聯絡人回應%@</string>
+				<key>event</key>
+				<string>對行程回應%@</string>
+				<key>image</key>
+				<string>對影像回應%@</string>
+				<key>location</key>
+				<string>對位置回應%@</string>
+				<key>movie</key>
+				<string>對影片回應%@</string>
+				<key>text</key>
+				<string>對「%2$@」回應%1$@</string>
+				<key>walletOrder</key>
+				<string>對「錢包」訂單回應%@</string>
+				<key>walletPass</key>
+				<string>對「錢包」票卡回應%@</string>
+			</dict>
+			<key>remove</key>
+			<dict>
+				<key>attachment</key>
+				<string>收回對附件的%@</string>
+				<key>audio</key>
+				<string>收回對語音訊息的%@</string>
+				<key>contact</key>
+				<string>收回對聯絡人的%@</string>
+				<key>event</key>
+				<string>收回對行程的%@</string>
+				<key>image</key>
+				<string>收回對影像的%@</string>
+				<key>location</key>
+				<string>收回對位置的%@</string>
+				<key>movie</key>
+				<string>收回對影片的%@</string>
+				<key>text</key>
+				<string>收回對「%2$@」的%1$@</string>
+				<key>walletOrder</key>
+				<string>收回對「錢包」訂單的%@</string>
+				<key>walletPass</key>
+				<string>收回對「錢包」票卡的%@</string>
+			</dict>
+		</dict>
+	</dict>
+	<key>Note</key>
+	<string>Placeholders: emoji, then quoted text for the 'text' kind. Positional (%n$@) forms may reorder them.</string>
+	<key>Source</key>
+	<string>iOS 18.0 (22A3354) IMSharedUtilities.loctable</string>
+</dict>
+</plist>

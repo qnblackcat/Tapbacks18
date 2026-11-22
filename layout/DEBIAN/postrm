@@ -1,0 +1,16 @@
+#!/bin/sh
+# Daemons survive a respring: restart them so the hooks load (or unload). launchd relaunches them.
+killall -9 imagent identityservicesd IMDPersistenceAgent 2>/dev/null
+
+# On removal only (an upgrade keeps them): delete the debug logs and the list of messages tagged "unsend", which the tweak
+# wrote into one of these directories. The shell runs inside jbroot on roothide and sees the real filesystem on rootless
+# (/var/jb), so try both prefixes; the one that does not exist is skipped.
+case "$1" in
+	remove|purge)
+		for root in "" /var/jb; do
+			rm -rf "$root/var/mobile/Library/Caches/Tapbacks18" "$root/var/mobile/Library/Tapbacks18/Logs" "$root/var/tmp/Tapbacks18"
+			rmdir "$root/var/mobile/Library/Tapbacks18" 2>/dev/null
+		done
+		;;
+esac
+exit 0

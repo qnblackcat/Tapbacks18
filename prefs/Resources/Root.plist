@@ -1,0 +1,114 @@
+{
+    title = Tapbacks18;
+    items = (
+        {
+            cell = PSGroupCell;
+            label = "⚙️ General";
+            footerText = "Nothing is sent, converted or drawn while it is off, and emoji tapbacks show as hearts. Takes effect right away";
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Enabled";
+            key = enabled;
+            defaults = "com.qn.tapbacks18";
+            default = 1;
+        },
+        {
+            cell = PSGroupCell;
+            label = "🧪 Experimental";
+            footerText = "Makes this device tell Apple it supports iOS 18+ emoji tapbacks\n\nTurn it on if you want emoji from iOS 18+ devices without Tapbacks18 to show on the exact photo/video/file they were sent to; otherwise they will land on the wrong one. You DO NOT need it for text messages, or between devices that all have Tapbacks18\n\nAfter changing it, turn iMessage off and on to register again. This changes the registration data sent to Apple. It has been tested on the developer's own devices without any sign of being flagged, but use it at your own risk\n\nBefore uninstalling Tapbacks18, turn this off and toggle iMessage again; otherwise iOS 18+ keeps sending emoji tapbacks this device cannot show";
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Native emoji tapbacks";
+            key = nativeEmojiTapbacks;
+            defaults = "com.qn.tapbacks18";
+            default = 0;
+        },
+        {
+            cell = PSGroupCell;
+            label = "🔒 Privacy";
+            footerText = "You still see other people's Read, Delivered and typing status (must enable \"Send Read Receipts\")\n\nHide Delivered only works on devices with Tapbacks18 installed. If you have other Apple devices, the sender still sees Delivered from them\n\nConversation Privacy lists chats with their own settings, which override the switches above";
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Hide Read status";
+            key = hideRead;
+            defaults = "com.qn.tapbacks18";
+            default = 0;
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Hide Delivered status";
+            key = hideDelivered;
+            defaults = "com.qn.tapbacks18";
+            default = 0;
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Hide Typing indicator";
+            key = hideTyping;
+            defaults = "com.qn.tapbacks18";
+            default = 0;
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Keep Unsent messages";
+            key = blockUnsend;
+            defaults = "com.qn.tapbacks18";
+            default = 0;
+        },
+        {
+            cell = PSLinkCell;
+            label = "Conversation Privacy";
+            detail = T18ChatListController;
+        },
+        {
+            cell = PSGroupCell;
+            label = "🛠️ Troubleshooting";
+            footerText = "Debug: writes a log on this device (about 128 KB per process) to attach to bug reports. Message text and phone numbers or emails are replaced by their length. Nothing is logged while it is off\n\nRestart Messages & Daemons: kills related daemons and Messages so they reload the Tapbacks18 hooks";
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Debug";
+            key = debug;
+            defaults = "com.qn.tapbacks18";
+            default = 0;
+        },
+        {
+            cell = PSButtonCell;
+            label = "Copy Debug Log";
+            action = copyLog;
+        },
+        {
+            cell = PSButtonCell;
+            label = "Clear Debug Log";
+            action = clearLog;
+        },
+        {
+            cell = PSButtonCell;
+            label = "Restart Messages & Daemons";
+            action = restartAll;
+        },
+        {
+            cell = PSGroupCell;
+            label = "ℹ️ About";
+            footerText = "© 2026 Qn (Đạt Nguyễn)";
+        },
+        {
+            cell = PSTitleValueCell;
+            label = "Version";
+            get = "tweakVersion:";
+        },
+        {
+            cell = PSButtonCell;
+            label = "Source Code (GitHub)";
+            action = "openSourceCode:";
+        },
+        {
+            cell = PSButtonCell;
+            label = "Twitter (Đạt)";
+            action = "openTwitter:";
+        }
+    );
+}

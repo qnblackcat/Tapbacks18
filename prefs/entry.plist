@@ -1,0 +1,10 @@
+{
+    entry = {
+        bundle = Tapbacks18Prefs;
+        cell = PSLinkCell;
+        detail = T18RootListController;
+        icon = "icon.png";
+        isController = 1;
+        label = Tapbacks18;
+    };
+}

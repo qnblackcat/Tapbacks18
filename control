@@ -1,0 +1,10 @@
+Package: com.qn.tapbacks18
+Name: Tapbacks18
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Version: 2.1.0
+Architecture: iphoneos-arm
+Description: iOS 18 emoji Tapbacks in Messages on iOS 15-17: react with any emoji, send and receive with iOS 18. Also hides Read, Delivered and typing status and keeps unsent messages, for all chats or per conversation.
+Maintainer: Qn <qnblackcat@gmail.com>
+Author: Qn <qnblackcat@gmail.com>
+Section: Tweaks
+Icon: file:///Library/PreferenceBundles/Tapbacks18Prefs.bundle/package.png
