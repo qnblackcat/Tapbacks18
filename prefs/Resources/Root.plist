@@ -66,22 +66,31 @@
         {
             cell = PSGroupCell;
             label = "🛠️ Troubleshooting";
-            footerText = "Debug: writes a log on this device (about 128 KB per process) to attach to bug reports. Message text and phone numbers or emails are replaced by their length. Nothing is logged while it is off\n\nRestart Messages & Daemons: kills related daemons and Messages so they reload the Tapbacks18 hooks";
+            footerText = "Debug: writes a log on this device to attach to bug reports. Message text and phone numbers or emails are replaced by their length\n\nRestart Messages & Daemons: kills related daemons and Messages so they reload the Tapbacks18 hooks";
         },
         {
             cell = PSSwitchCell;
             label = "Debug";
+            id = debugSwitch;
             key = debug;
             defaults = "com.qn.tapbacks18";
             default = 0;
         },
         {
             cell = PSButtonCell;
+            id = debugLogShare;
+            label = "Share Debug Log";
+            action = shareLog;
+        },
+        {
+            cell = PSButtonCell;
+            id = debugLogCopy;
             label = "Copy Debug Log";
             action = copyLog;
         },
         {
             cell = PSButtonCell;
+            id = debugLogClear;
             label = "Clear Debug Log";
             action = clearLog;
         },
@@ -93,7 +102,7 @@
         {
             cell = PSGroupCell;
             label = "ℹ️ About";
-            footerText = "© 2026 Qn (Đạt Nguyễn)";
+            footerText = "© 2026 Qn (Đạt Nguyễn)\nLicensed under the GNU GPLv3";
         },
         {
             cell = PSTitleValueCell;

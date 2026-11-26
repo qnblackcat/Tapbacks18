@@ -14,6 +14,10 @@
 
 extern char **environ;
 
+static NSArray<NSString *> *T18DebugRowIDs(void) {
+	return @[ @"debugLogShare", @"debugLogCopy", @"debugLogClear" ];
+}
+
 // Kills every process called name with kill(2); returns a short failure reason, nil on success.
 static NSString *T18KillByName(NSString *name) {
 	int mib[] = { CTL_KERN, KERN_PROC, KERN_PROC_ALL };
@@ -57,12 +61,10 @@ static BOOL T18Killall(NSString *name) {
 
 - (void)setPreferenceValue:(id)value specifier:(PSSpecifier *)specifier {
 	NSString *key = specifier.properties[@"key"];
-	if ([key isEqualToString:ETPrefsDebugKey] && [value boolValue]) {
-		[self presentAlertWithTitle:@"Enable Debug?"
-			message:@"Writes a debug log on this device (about 128 KB per process, oldest lines are dropped). Message text and phone numbers or emails are replaced by their length. Turn it off when you are done."
-			confirmTitle:@"Enable"
-			confirm:^{ ETPrefsSet(value, ETPrefsDebugKey); }
-			cancel:^{ [self reloadSpecifier:specifier animated:YES]; }];
+	if ([key isEqualToString:ETPrefsDebugKey]) {
+		[super setPreferenceValue:value specifier:specifier];
+		if (![value boolValue]) ETLogFileClear();
+		[self setDebugRowsVisible:[value boolValue]];
 		return;
 	}
 	if (![key isEqualToString:ETPrefsNativeEmojiTapbacksKey]) {
@@ -88,8 +90,41 @@ static BOOL T18Killall(NSString *name) {
 	if (!_specifiers) {
 		[self migrateOldPreferences];
 		_specifiers = [self loadSpecifiersFromPlistName:@"Root" target:self];
+		// The log buttons only make sense while Debug is on.
+		if (![ETPrefsLoad()[ETPrefsDebugKey] boolValue]) {
+			NSMutableArray *kept = [NSMutableArray array];
+			for (PSSpecifier *specifier in _specifiers) {
+				if (![T18DebugRowIDs() containsObject:specifier.identifier]) [kept addObject:specifier];
+			}
+			_specifiers = kept;
+		}
 	}
 	return _specifiers;
+}
+
+// Share / Copy / Clear exist only while Debug is on: add them under the switch or drop them.
+- (void)setDebugRowsVisible:(BOOL)visible {
+	BOOL present = [self specifierForID:@"debugLogShare"] != nil;
+	if (visible == present) return;
+	if (!visible) {
+		NSMutableArray *rows = [NSMutableArray array];
+		for (NSString *rowID in T18DebugRowIDs()) {
+			PSSpecifier *row = [self specifierForID:rowID];
+			if (row) [rows addObject:row];
+		}
+		[self removeContiguousSpecifiers:rows animated:YES];
+		return;
+	}
+	NSMutableArray *rows = [NSMutableArray array];
+	NSArray *titles = @[ @"Share Debug Log", @"Copy Debug Log", @"Clear Debug Log" ];
+	NSArray *actions = @[ @"shareLog", @"copyLog", @"clearLog" ];
+	for (NSUInteger i = 0; i < titles.count; i++) {
+		PSSpecifier *row = [PSSpecifier preferenceSpecifierNamed:titles[i] target:self set:nil get:nil detail:nil cell:PSButtonCell edit:nil];
+		row.identifier = T18DebugRowIDs()[i];
+		row.buttonAction = NSSelectorFromString(actions[i]);
+		[rows addObject:row];
+	}
+	[self insertContiguousSpecifiers:rows afterSpecifier:[self specifierForID:@"debugSwitch"] animated:YES];
 }
 
 - (void)killProcesses:(NSArray<NSString *> *)names successTitle:(NSString *)successTitle {
@@ -110,17 +145,38 @@ static BOOL T18Killall(NSString *name) {
 	[self killProcesses:@[ @"imagent", @"IMDPersistenceAgent", @"MobileSMS" ] successTitle:@"Messages and daemons restarted"];
 }
 
-- (void)copyLog {
+// Log with a device header, or nil (after telling the user) when it is empty.
+- (NSString *)logForSending {
 	NSString *log = ETLogFileRead(T18CopyMaxBytes);
 	if (!log.length) {
 		[self presentAlertWithTitle:@"Debug log is empty" message:@"Turn on Debug, then receive or send a message." confirmTitle:@"OK" confirm:nil cancel:nil];
-		return;
+		return nil;
 	}
 	struct utsname system;
 	uname(&system);
 	NSString *header = [NSString stringWithFormat:@"Tapbacks18 debug log, iOS %@, %s\n", [UIDevice currentDevice].systemVersion, system.machine];
-	[UIPasteboard generalPasteboard].string = [header stringByAppendingString:log];
+	return [header stringByAppendingString:log];
+}
+
+- (void)copyLog {
+	NSString *log = [self logForSending];
+	if (!log) return;
+	[UIPasteboard generalPasteboard].string = log;
 	[self presentAlertWithTitle:@"Copied" message:[NSString stringWithFormat:@"%lu KB of debug log copied to the clipboard.", (unsigned long)(log.length / 1024 + 1)] confirmTitle:@"OK" confirm:nil cancel:nil];
+}
+
+- (void)shareLog {
+	NSString *log = [self logForSending];
+	if (!log) return;
+	NSURL *url = [NSURL fileURLWithPath:[NSTemporaryDirectory() stringByAppendingPathComponent:@"Tapbacks18-debug-log.txt"]];
+	NSError *error = nil;
+	if (![log writeToURL:url atomically:YES encoding:NSUTF8StringEncoding error:&error]) {
+		[self presentAlertWithTitle:@"Could not write the log file" message:error.localizedDescription confirmTitle:@"OK" confirm:nil cancel:nil];
+		return;
+	}
+	UIActivityViewController *sheet = [[UIActivityViewController alloc] initWithActivityItems:@[ url ] applicationActivities:nil];
+	sheet.popoverPresentationController.sourceView = self.view;
+	[self presentViewController:sheet animated:YES completion:nil];
 }
 
 - (void)clearLog {
