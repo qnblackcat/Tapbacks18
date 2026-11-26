@@ -1,4 +1,4 @@
 #!/bin/sh
 # Daemons survive a respring: restart them so the hooks load (or unload). launchd relaunches them.
-killall -9 imagent identityservicesd IMDPersistenceAgent 2>/dev/null
+killall -9 imagent identityservicesd IMDPersistenceAgent MobileSMS 2>/dev/null
 exit 0
