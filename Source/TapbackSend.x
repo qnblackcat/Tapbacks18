@@ -152,11 +152,6 @@ static void ETDismissFullScreenBalloon(UIViewController *fullScreen) {
 	}
 }
 
-// How long the context menu needs to disappear: the emoji sheet cannot take the keyboard before that.
-// 0.45 was the first safe value; the log shows this wait is ~80% of the time before the keyboard starts. If the keyboard
-// shows as a frozen snapshot, raise it again.
-static const double ETMenuDismissDelay = 0.3;
-
 static void ETOpenEmojiKeyboard(CKMessageAcknowledgmentPickerBarViewController *picker) {
 	// On iOS 17.1.1 the picker's delegate is the CKChatController itself; otherwise try one level up.
 	SEL sendSel = @selector(sendMessageAcknowledgment:chatItem:previewController:);
@@ -191,9 +186,12 @@ static void ETOpenEmojiKeyboard(CKMessageAcknowledgmentPickerBarViewController *
 		});
 		return;
 	}
+	ETCoverTranscript(chat);
 	ETDismissTranscriptContextMenu(chat);
-	// dismissMenu has no completion; present once the menu's dismiss animation is over (tune ETMenuDismissDelay).
-	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(ETMenuDismissDelay * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{
+	// No wait: after a delay ChatKit raises its own keyboard again and the sheet then hides it (visible flicker). Present on
+	// the next run loop turn. Presenting before the menu is dismissed does not work: the sheet is presented from the menu's own
+	// view controller and goes away with it, taking the keyboard along.
+	dispatch_async(dispatch_get_main_queue(), ^{
 		ETPresentEmojiSheet(weakChat, onPick);
 	});
 }
