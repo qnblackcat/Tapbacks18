@@ -16,7 +16,7 @@
         {
             cell = PSGroupCell;
             label = "🎨 Appearance";
-            footerText = "Draws the six classic tapbacks in the Tapback picker with the colored iOS 18 look. Reopen the picker to see the change";
+            footerText = "Draws the six classic emojis in the Tapback picker with the colored iOS 18 look";
         },
         {
             cell = PSSwitchCell;
@@ -78,7 +78,7 @@
         {
             cell = PSGroupCell;
             label = "🛠️ Troubleshooting";
-            footerText = "Debug: writes a log on this device to attach to bug reports. Message text and phone numbers or emails are replaced by their length\n\nRestart Messages & Daemons: kills related daemons and Messages so they reload the Tapbacks18 hooks";
+            footerText = "Turn on Debug, reproduce the problem, then share or copy the log. Message text and phone numbers or emails are replaced by their length";
         },
         {
             cell = PSSwitchCell;
@@ -108,6 +108,7 @@
         },
         {
             cell = PSButtonCell;
+            id = debugRestart;
             label = "Restart Messages & Daemons";
             action = restartAll;
         },

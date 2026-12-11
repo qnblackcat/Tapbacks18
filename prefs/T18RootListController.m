@@ -15,7 +15,7 @@
 extern char **environ;
 
 static NSArray<NSString *> *T18DebugRowIDs(void) {
-	return @[ @"debugLogShare", @"debugLogCopy", @"debugLogClear" ];
+	return @[ @"debugLogShare", @"debugLogCopy", @"debugLogClear", @"debugRestart" ];
 }
 
 // Kills every process called name with kill(2); returns a short failure reason, nil on success.
@@ -90,7 +90,7 @@ static BOOL T18Killall(NSString *name) {
 	if (!_specifiers) {
 		[self migrateOldPreferences];
 		_specifiers = [self loadSpecifiersFromPlistName:@"Root" target:self];
-		// The log buttons only make sense while Debug is on.
+		// The log and restart buttons only show while Debug is on.
 		if (![ETPrefsLoad()[ETPrefsDebugKey] boolValue]) {
 			NSMutableArray *kept = [NSMutableArray array];
 			for (PSSpecifier *specifier in _specifiers) {
@@ -102,7 +102,7 @@ static BOOL T18Killall(NSString *name) {
 	return _specifiers;
 }
 
-// Share / Copy / Clear exist only while Debug is on: add them under the switch or drop them.
+// Share / Copy / Clear / Restart exist only while Debug is on: add them under the switch or drop them.
 - (void)setDebugRowsVisible:(BOOL)visible {
 	BOOL present = [self specifierForID:@"debugLogShare"] != nil;
 	if (visible == present) return;
@@ -116,8 +116,8 @@ static BOOL T18Killall(NSString *name) {
 		return;
 	}
 	NSMutableArray *rows = [NSMutableArray array];
-	NSArray *titles = @[ @"Share Debug Log", @"Copy Debug Log", @"Clear Debug Log" ];
-	NSArray *actions = @[ @"shareLog", @"copyLog", @"clearLog" ];
+	NSArray *titles = @[ @"Share Debug Log", @"Copy Debug Log", @"Clear Debug Log", @"Restart Messages & Daemons" ];
+	NSArray *actions = @[ @"shareLog", @"copyLog", @"clearLog", @"restartAll" ];
 	for (NSUInteger i = 0; i < titles.count; i++) {
 		PSSpecifier *row = [PSSpecifier preferenceSpecifierNamed:titles[i] target:self set:nil get:nil detail:nil cell:PSButtonCell edit:nil];
 		row.identifier = T18DebugRowIDs()[i];
