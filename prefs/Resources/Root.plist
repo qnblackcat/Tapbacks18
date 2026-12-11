@@ -15,6 +15,18 @@
         },
         {
             cell = PSGroupCell;
+            label = "🎨 Appearance";
+            footerText = "Draws the six classic tapbacks in the Tapback picker with the colored iOS 18 look. Reopen the picker to see the change";
+        },
+        {
+            cell = PSSwitchCell;
+            label = "Colored Tapbacks";
+            key = coloredTapbacks;
+            defaults = "com.qn.tapbacks18";
+            default = 1;
+        },
+        {
+            cell = PSGroupCell;
             label = "🧪 Experimental";
             footerText = "Makes this device tell Apple it supports iOS 18+ emoji tapbacks\n\nTurn it on if you want emoji from iOS 18+ devices without Tapbacks18 to show on the exact photo/video/file they were sent to; otherwise they will land on the wrong one. You DO NOT need it for text messages, or between devices that all have Tapbacks18\n\nAfter changing it, turn iMessage off and on to register again. This changes the registration data sent to Apple. It has been tested on the developer's own devices without any sign of being flagged, but use it at your own risk\n\nBefore uninstalling Tapbacks18, turn this off and toggle iMessage again; otherwise iOS 18+ keeps sending emoji tapbacks this device cannot show";
         },

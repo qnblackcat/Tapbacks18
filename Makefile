@@ -18,7 +18,7 @@ Tapbacks18IDS_FRAMEWORKS = Foundation
 Tapbacks18IDS_LIBRARIES = z
 Tapbacks18IDS_CFLAGS = -fobjc-arc
 
-Tapbacks18Daemon_FILES = $(sort $(filter-out Source/IDSHook.x,$(wildcard Source/*Hook.x Source/*Hook.xm)) $(filter-out Source/ETAcknowledgment.m Source/ETChatPrivacyPage.m Source/ETEmojiSheet.m,$(wildcard Source/ET*.m)))
+Tapbacks18Daemon_FILES = $(sort $(filter-out Source/IDSHook.x,$(wildcard Source/*Hook.x Source/*Hook.xm)) $(filter-out Source/ETAcknowledgment.m Source/ETChatPrivacyPage.m Source/ETEmojiSheet.m Source/ETColorTapback.m,$(wildcard Source/ET*.m)))
 Tapbacks18Daemon_FRAMEWORKS = Foundation
 Tapbacks18Daemon_LIBRARIES = z
 Tapbacks18Daemon_CFLAGS = -fobjc-arc

@@ -3,12 +3,13 @@
 #include <roothide.h>
 #include <notify.h>
 
-static BOOL ETEnabled = YES, ETNativeEnabled = NO, ETDebug = NO, ETHideRead = NO, ETHideDelivered = NO, ETHideTyping = NO, ETBlockUnsend = NO;
+static BOOL ETEnabled = YES, ETNativeEnabled = NO, ETColored = YES, ETDebug = NO, ETHideRead = NO, ETHideDelivered = NO, ETHideTyping = NO, ETBlockUnsend = NO;
 
 static void ETReloadCache(void) {
 	NSDictionary *prefs = ETPrefsLoad();
 	ETEnabled = prefs[ETPrefsEnabledKey] ? [prefs[ETPrefsEnabledKey] boolValue] : YES;
 	ETNativeEnabled = [prefs[ETPrefsNativeEmojiTapbacksKey] boolValue];
+	ETColored = prefs[ETPrefsColoredTapbacksKey] ? [prefs[ETPrefsColoredTapbacksKey] boolValue] : YES;
 	ETDebug = [prefs[ETPrefsDebugKey] boolValue];
 	ETHideRead = [prefs[ETPrefsHideReadKey] boolValue];
 	ETHideDelivered = [prefs[ETPrefsHideDeliveredKey] boolValue];
@@ -56,6 +57,11 @@ BOOL ETTweakEnabled(void) {
 BOOL ETNativeEmojiTapbacksEnabled(void) {
 	ETEnsureCache();
 	return ETNativeEnabled;
+}
+
+BOOL ETColoredTapbacksEnabled(void) {
+	ETEnsureCache();
+	return ETEnabled && ETColored;
 }
 
 BOOL ETDebugEnabled(void) {

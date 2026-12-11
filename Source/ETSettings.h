@@ -3,6 +3,7 @@
 #define ETPrefsChangedNotification "com.qn.tapbacks18/ReloadPrefs"
 #define ETPrefsEnabledKey @"enabled"
 #define ETPrefsNativeEmojiTapbacksKey @"nativeEmojiTapbacks"
+#define ETPrefsColoredTapbacksKey @"coloredTapbacks"
 #define ETPrefsDebugKey @"debug"
 #define ETPrefsHideReadKey @"hideRead"
 #define ETPrefsHideDeliveredKey @"hideDelivered"
@@ -21,6 +22,8 @@ void ETPrefsReplaceAll(NSDictionary *prefs);
 BOOL ETTweakEnabled(void);
 // Experimental "native emoji tapbacks" switch (default NO).
 BOOL ETNativeEmojiTapbacksEnabled(void);
+// Colored iOS 18 look for the six classic tapbacks in the picker (default YES).
+BOOL ETColoredTapbacksEnabled(void);
 // Debug log switch (default NO).
 BOOL ETDebugEnabled(void);
 
