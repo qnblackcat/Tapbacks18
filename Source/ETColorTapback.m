@@ -17,7 +17,7 @@ static NSString *ETHahaName(void) {
 	return [@"haha-" stringByAppendingString:map[code] ?: @"ENG"];
 }
 
-UIImage *ETColorTapbackImage(long long type) {
+static UIImage *ETColorTapbackImage(long long type) {
 	static NSMutableDictionary<NSString *, UIImage *> *cache;
 	static dispatch_once_t once;
 	dispatch_once(&once, ^{ cache = [NSMutableDictionary dictionary]; });
@@ -160,7 +160,6 @@ void ETApplyColorTapback(UIView *glyph, long long type, BOOL on, NSInteger mode)
 	colored.hidden = NO;
 	colored.frame = glyph.bounds;
 	[glyph bringSubviewToFront:colored];
-	colored.layer.zPosition = 1000; // above any layer ChatKit adds to the glyph later (its animations)
 	// Hide whatever else the glyph draws; the glyph itself stays visible so its own animations still run on the image.
 	for (UIView *sub in glyph.subviews) {
 		if (sub != colored && !sub.hidden) { objc_setAssociatedObject(sub, ETColorForcedKey, @YES, OBJC_ASSOCIATION_RETAIN_NONATOMIC); sub.hidden = YES; [hidden addObject:sub]; }

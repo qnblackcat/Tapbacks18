@@ -1,4 +1,5 @@
-// ColorPickerUI: the six classic tapbacks in the iOS 18 look: colored in the picker bar, a tinted silhouette on the message's platter.
+// ColorPickerUI: the six classic tapbacks in the iOS 18 look: colored in the picker bar (white with soft shading when selected),
+// and on a message's platter the heart colored, the others white on the blue platter.
 // The colored image is a subview of ChatKit's glyph view, so it follows the glyph's show / select animations.
 
 #import <UIKit/UIKit.h>
@@ -27,11 +28,10 @@
 }
 %end
 
-// The glyphs' own animations add layers / un-hide parts: hide them again right away and once more a moment later.
+// The glyphs' own animations add layers / un-hide parts: hide them again right away and once more on the next run loop.
 static void ETReapplyAfterAnimation(UIView *glyph) {
 	ETReapplyColorTapback(glyph);
 	dispatch_async(dispatch_get_main_queue(), ^{ ETReapplyColorTapback(glyph); });
-	dispatch_after(dispatch_time(DISPATCH_TIME_NOW, (int64_t)(0.15 * NSEC_PER_SEC)), dispatch_get_main_queue(), ^{ ETReapplyColorTapback(glyph); });
 }
 
 %hook CKHeartAcknowledgmentGlyphView
@@ -83,11 +83,31 @@ static void ETReapplyAfterAnimation(UIView *glyph) {
 }
 %end
 
+// The circle behind the selected item: iOS 18's lighter blue (#5AA9F8) instead of the system blue.
+static BOOL ETIsSystemBlue(UIColor *color) {
+	CGFloat r, g, b, a;
+	return color && [color getRed:&r green:&g blue:&b alpha:&a] && a > 0.5 && b > 0.85 && r < 0.3 && g > 0.35 && g < 0.65;
+}
+
+static void ETRecolorCircle(UIView *view, UIView *skip, int depth) {
+	static UIColor *light;
+	if (!light) light = [UIColor colorWithRed:0.353 green:0.663 blue:0.973 alpha:1];
+	if (view == skip) return;
+	if (ETIsSystemBlue(view.backgroundColor)) view.backgroundColor = light;
+	if (view.layer.backgroundColor && ETIsSystemBlue([UIColor colorWithCGColor:view.layer.backgroundColor])) view.layer.backgroundColor = light.CGColor;
+	if (depth <= 0) return;
+	for (UIView *sub in view.subviews) ETRecolorCircle(sub, skip, depth - 1);
+}
+
 %hook CKMessageAcknowledgmentPickerBarItemView
 
 - (void)layoutSubviews {
 	%orig;
 	ETApplyColorTapback(self.acknowledgmentGlyphView, self.messageAcknowledgmentType, ETColoredTapbacksEnabled(), self.displaySelected ? 2 : 0);
+	if (ETColoredTapbacksEnabled() && self.displaySelected) {
+		ETLog(@"Color", [NSString stringWithFormat:@"selected item bg=%@ layerbg=%@ subviews=%@", self.backgroundColor, self.layer.backgroundColor, self.subviews]);
+		ETRecolorCircle(self, self.acknowledgmentGlyphView, 2);
+	}
 }
 
 %end
