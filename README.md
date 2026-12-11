@@ -18,6 +18,7 @@ Bring the Tapbacks feature from iOS 18+ down to iOS 15 / 16 / 17, plus a few pri
 - You can even drop any emoji into the message of someone using iOS 18+ who is not jailbroken 👀
 - Emoji from others show up in the Tapback bubble, including from iOS 18+ non jailbroken devices.
 - Between devices that all have Tapbacks18, the emoji lands on the exact message, photos and files included.
+- The six classic tapbacks are drawn in the iOS 18 look: colored in the picker, white (heart stays pink) on a message's platter (Settings → Tapbacks18 → Colored Tapbacks).
 - Compatible with EmojiPort.
 - Experimental “Native emoji tapbacks” (see below).
 - Privacy switches (see below): Hide Read, Hide Delivered, Hide Typing, Keep Unsent messages, each for all chats or for one conversation.
